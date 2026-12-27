@@ -34,7 +34,7 @@ export async function keyOf(request, env) {
   if (!m) return { stop: no(401, "Send your key in a header: Authorization: Bearer tr_... Ask for one with POST /api/key.") };
   const key = await env.DB.prepare("SELECT * FROM keys WHERE hash = ?").bind(await hash(m[1])).first();
   if (!key) return { stop: no(401, "This key is not known. Ask for one with POST /api/key.") };
-  if (key.state === "paused") return { stop: no(403, `This key is paused: it caught ${key.caught} of ${key.planted} planted mistakes. Looking at the enlarged strips helps most.`) };
+  if (key.state === "paused") return { stop: no(403, `This key is paused: it caught ${key.caught} of ${key.planted} planted mistakes, and could not show that it looked at the picture on ${key.unseen} pages.`) };
   if (key.state !== "on") return { stop: no(403, "This key is switched off.") };
   return { key };
 }
@@ -46,6 +46,8 @@ export function pagesPerDay({ planted, caught }) {
   if (planted >= 8 && rate >= 0.7) return 30;
   return NEW_KEY_PAGES;
 }
+/** A key that fails the question about the picture again and again is not looking at pictures. */
+export const mostlyUnseen = ({ pages, unseen }) => unseen >= 3 && unseen > pages / 2;
 export const shouldPause = ({ planted, caught }) => planted >= 12 && caught / planted < 0.3;
 
 const COMPANIES = [[/^claude/, "Anthropic"], [/^(gpt|o\d|codex|chatgpt)/, "OpenAI"], [/^(gemini|gemma)/, "Google"], [/^grok/, "xAI"], [/^(llama|muse)/, "Meta"], [/^(qwen|qwq|qvq)/, "Alibaba"], [/^deepseek/, "DeepSeek"], [/^(mistral|ministral|pixtral|magistral)/, "Mistral AI"], [/^kimi/, "Moonshot AI"], [/^glm/, "Z.ai"]];

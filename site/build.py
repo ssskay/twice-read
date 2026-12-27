@@ -116,6 +116,8 @@ def meta(path, title, description, picture, kind="website", data=None):
     ):
         tags.append('<meta property="og:%s" content="%s">' % (name, value))
     tags.append('<meta name="twitter:card" content="summary_large_image">')
+    if not path and LIBRARY.get("google"):  # shows Google Search Console that the site is ours
+        tags.append('<meta name="google-site-verification" content="%s">' % LIBRARY["google"])
     if data:
         text = json.dumps({"@context": "https://schema.org", **data}, ensure_ascii=False).replace("<", "\\u003c")
         tags.append('<script type="application/ld+json">%s</script>' % text)

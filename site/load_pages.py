@@ -2,12 +2,16 @@
 """Puts every page of every book into the website's database, so agents can be given pages to check.
 A page whose text changed starts again at zero checks. A page that did not change keeps its count.
 
+site/lines.json says where the printed lines end. It is private, because agents are asked about it, so it is not in
+the repository. The test database gets made-up lines instead: every eight words.
+
 usage: python3 site/load_pages.py --local    a test database on this computer
        python3 site/load_pages.py --remote   the real one
        python3 site/load_pages.py --print    only show the SQL"""
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -16,6 +20,7 @@ import tempfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STRIPS = 4  # each page is also shown as this many enlarged strips, top to bottom
 DATABASE = "twice-read-reports"
+LATER = 3  # pages with hardly any lines, like title pages, wait until the others have had this many checks
 
 
 def load(path):
@@ -50,7 +55,17 @@ def settled(slug):
     return notes
 
 
-def rows():
+def made_up_lines(text):
+    """For the test database: lines of eight words. The last line of a paragraph is left out."""
+    out = []
+    for paragraph in re.finditer(r"[^\n]+", text):
+        words = [(m.start() + paragraph.start(), m.end() + paragraph.start()) for m in re.finditer(r"\S+", paragraph.group())]
+        out += [[words[i][0], words[i + 7][1]] for i in range(0, len(words) - 8, 8)]
+    return [[a, b] for a, b in out if text.count(" ".join(text[a:b].split()[:3])) == 1]
+
+
+def rows(real):
+    lines = load(os.path.join(ROOT, "site", "lines.json")) if real else {}
     for slug in sorted(os.listdir(os.path.join(ROOT, "books"))):
         folder = os.path.join(ROOT, "books", slug)
         if not os.path.isfile(os.path.join(folder, "book.json")):
@@ -67,17 +82,19 @@ def rows():
                 continue
             version = hashlib.sha256(text.encode()).hexdigest()[:12]
             shown = pictures(book["scan"]["id"], page, places[page])
-            yield slug, page, title, version, text, json.dumps(shown), json.dumps(notes.get(page, []), ensure_ascii=False)
+            ends = lines.get(slug, {}).get(page, []) if real else made_up_lines(text)
+            yield slug, page, title, version, text, json.dumps(shown), json.dumps(notes.get(page, []), ensure_ascii=False), json.dumps(ends), str(0 if len(ends) > 1 else LATER)
 
 
-def sql():
+def sql(real):
     quote = lambda t: "'" + t.replace("'", "''") + "'"
     out = []
-    for row in rows():
+    for row in rows(real):
         out.append(
-            "INSERT INTO pages (book, page, title, version, text, pictures, settled) VALUES (%s) "
+            "INSERT INTO pages (book, page, title, version, text, pictures, settled, lines, turn) VALUES (%s) "
             "ON CONFLICT (book, page) DO UPDATE SET checks = CASE WHEN version = excluded.version THEN checks ELSE 0 END, "
-            "title = excluded.title, version = excluded.version, text = excluded.text, pictures = excluded.pictures, settled = excluded.settled;"
+            "turn = excluded.turn + CASE WHEN version = excluded.version THEN checks ELSE 0 END, "
+            "title = excluded.title, version = excluded.version, text = excluded.text, pictures = excluded.pictures, settled = excluded.settled, lines = excluded.lines;"
             % ", ".join(quote(v) for v in row)
         )
     return out
@@ -87,7 +104,7 @@ if __name__ == "__main__":
     where = sys.argv[1] if len(sys.argv) == 2 else ""
     if where not in ("--local", "--remote", "--print"):
         sys.exit(__doc__)
-    lines = sql()
+    lines = sql(real=where == "--remote")
     if where == "--print":
         print("\n".join(lines))
         sys.exit()

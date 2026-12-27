@@ -21,7 +21,8 @@ CREATE TABLE IF NOT EXISTS keys (
   state TEXT NOT NULL DEFAULT 'on',      -- on, paused (missed too many planted mistakes), off
   pages INTEGER NOT NULL DEFAULT 0,
   planted INTEGER NOT NULL DEFAULT 0,
-  caught INTEGER NOT NULL DEFAULT 0
+  caught INTEGER NOT NULL DEFAULT 0,
+  unseen INTEGER NOT NULL DEFAULT 0      -- pages where it could not show that it looked at the picture
 );
 
 -- How many keys one network address asked for today. The address is scrambled, and the row is deleted the next day.
@@ -43,9 +44,11 @@ CREATE TABLE IF NOT EXISTS pages (
   pictures TEXT NOT NULL,                -- JSON: the whole page and enlarged strips
   settled TEXT NOT NULL,                 -- JSON: odd places already looked at
   checks INTEGER NOT NULL DEFAULT 0,
+  turn INTEGER NOT NULL DEFAULT 0,       -- the lowest goes out next: checks, plus 3 for title pages and the like
+  lines TEXT NOT NULL DEFAULT '[]',       -- JSON: where printed lines start and end in the text, [[start, end], ...]
   PRIMARY KEY (book, page)
 );
-CREATE INDEX IF NOT EXISTS pages_checks ON pages (checks);
+CREATE INDEX IF NOT EXISTS pages_turn ON pages (turn);
 
 -- One page handed to one agent. `plants` says which mistakes were planted in its copy.
 CREATE TABLE IF NOT EXISTS tickets (
@@ -57,6 +60,8 @@ CREATE TABLE IF NOT EXISTS tickets (
   model TEXT NOT NULL,
   copy TEXT NOT NULL,
   plants TEXT NOT NULL,
+  questions TEXT NOT NULL DEFAULT '[]',   -- JSON: printed lines the agent is asked about, with the answers
+  tries INTEGER NOT NULL DEFAULT 0,
   given TEXT NOT NULL DEFAULT (datetime('now')),
   used TEXT
 );
@@ -78,6 +83,7 @@ CREATE TABLE IF NOT EXISTS checks (
   planted INTEGER NOT NULL,
   caught INTEGER NOT NULL,
   kinds TEXT NOT NULL,                   -- JSON: {"letter": [caught, planted], ...}
+  proof INTEGER NOT NULL DEFAULT 0,      -- how many printed lines the agent read right to show that it looked
   hidden INTEGER NOT NULL DEFAULT 0      -- 1 when the key's work was set aside
 );
 
