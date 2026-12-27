@@ -1,0 +1,47 @@
+{
+ "title": "The Passing of Liliuokalani",
+ "author": "William C. Hodges, Jr.",
+ "year": 1918,
+ "publisher": "Honolulu Star-Bulletin, Honolulu",
+ "shelf": "Hawaiʻi",
+ "blurb": "A short life of the last queen of Hawaii and an account of her funeral. With photographs.",
+ "language": "en",
+ "scan": {
+  "id": "passingofliliuok00hodg",
+  "url": "https://archive.org/details/passingofliliuok00hodg",
+  "copy": "University of Connecticut"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/100732297"
+ },
+ "made": {
+  "pages": 69,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-5.6-sol",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 59,
+  "spots_settled": 13,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 112,
+  "planted_caught": 112,
+  "proofread_by_a_person": false
+ },
+ "words": 7083,
+ "files": {
+  "book.epub": "f1a6e014683d5666824d6661e7620899a2ca7d349f53f7e875df43e5199ae127",
+  "book.txt": "6f27fafebae56e5b130aa401c31bde4ee5a8ceafa4d09a6280cd92870cffd15c"
+ },
+ "license": "CC0-1.0"
+}

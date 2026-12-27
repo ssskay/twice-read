@@ -1,0 +1,7 @@
+name: Something else
+description: A problem with the code or the website, a rights concern, or an idea
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What is it? }
+    validations: { required: true }

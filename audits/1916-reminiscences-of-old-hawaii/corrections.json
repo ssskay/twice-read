@@ -1,0 +1,44 @@
+{
+ "corrections": [
+  {
+   "page": "s046",
+   "was": "tin cylinder; used",
+   "now": "tin cylinder, used",
+   "why": "one mark, not two: a comma; neither reader had it"
+  },
+  {
+   "page": "s052",
+   "was": "Sea-men's Bethel",
+   "now": "Seamen's Bethel",
+   "why": "broken at a line end; printed unbroken as Seamen's Bethel elsewhere in the book (rule 4)"
+  },
+  {
+   "page": "s070",
+   "was": "average ability except",
+   "now": "average ability, except",
+   "why": "cut off by the edge of this scan; printed in the Library of Congress copy; both readers missed it"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s046",
+   "text": "tin cylinder, used",
+   "note": "a mark under the r in both copies; typed as a comma"
+  },
+  {
+   "page": "s022",
+   "text": "SOURCES OF DRINKING WATER",
+   "note": "this copy shows a blot like a full stop after OF, and both referees and the auditor read a full stop; the Library of Congress copy has nothing there"
+  },
+  {
+   "page": "s039",
+   "text": "mid-ribs",
+   "note": "broken at a line end and not printed whole elsewhere; the hyphen was kept under rule 4"
+  },
+  {
+   "page": "s067",
+   "text": "horse-men",
+   "note": "broken at a line end and not printed whole elsewhere; the hyphen was kept under rule 4"
+  }
+ ]
+}

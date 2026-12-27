@@ -1,0 +1,51 @@
+{
+ "hero": "1912-old-time-hawaiians",
+ "wall": [
+  {
+   "book": "1912-old-time-hawaiians",
+   "art": "canoes",
+   "span": 8,
+   "paper": "#79c3f2"
+  },
+  {
+   "book": "1912-old-time-hawaiians",
+   "art": "breadfruit",
+   "span": 4,
+   "paper": "#86d38c",
+   "show": "bottom"
+  },
+  {
+   "book": "1912-old-time-hawaiians",
+   "art": "mud-hen",
+   "span": 3,
+   "paper": "#ff9cc2",
+   "show": "whole"
+  },
+  {
+   "book": "1904-hawaii-its-people",
+   "art": "musical-club",
+   "span": 5,
+   "paper": "#ff8a63",
+   "show": "top"
+  },
+  {
+   "book": "1912-old-time-hawaiians",
+   "art": "feather-capes",
+   "span": 4,
+   "paper": "#ffb71b"
+  },
+  {
+   "book": "1880-aloha",
+   "art": "kaawaloa",
+   "span": 6,
+   "paper": "#86d38c"
+  },
+  {
+   "book": "1912-old-time-hawaiians",
+   "art": "flag",
+   "span": 6,
+   "paper": "#ff8a63",
+   "show": "whole"
+  }
+ ]
+}

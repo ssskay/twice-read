@@ -1,0 +1,47 @@
+{
+ "title": "Reminiscences of Old Hawaii",
+ "author": "Sereno Edwards Bishop",
+ "year": 1916,
+ "publisher": "Hawaiian Gazette Co., Honolulu",
+ "shelf": "Hawaiʻi",
+ "blurb": "A missionary’s son, born on Hawaii island in 1827, remembers the Kailua and Honolulu of his childhood.",
+ "language": "en",
+ "scan": {
+  "id": "reminiscencesofo00bish",
+  "url": "https://archive.org/details/reminiscencesofo00bish",
+  "copy": "University of California"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/001629019"
+ },
+ "made": {
+  "pages": 69,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-5.6-sol",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 39,
+  "spots_settled": 49,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 130,
+  "planted_caught": 129,
+  "proofread_by_a_person": false
+ },
+ "words": 31337,
+ "files": {
+  "book.epub": "28f1e2cd297c65547229ea85a8749bbcd0d282857da2a395cef8fdc2d2ebb1d1",
+  "book.txt": "d3a83275fb1fe24e0e97cc59fb14326612d71c0695dca743ef97582a7e179994"
+ },
+ "license": "CC0-1.0"
+}

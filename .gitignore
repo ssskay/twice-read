@@ -1,0 +1,14 @@
+# On the website, not here: python3 site/get_pictures.py
+books/*/book.epub
+books/*/cover.jpg
+books/*/art/
+books/*/web/*
+!books/*/web/index.html
+
+site/dist/
+site/contact.txt
+.wrangler/
+node_modules/
+__pycache__/
+work/
+.DS_Store

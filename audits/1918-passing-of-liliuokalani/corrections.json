@@ -1,0 +1,22 @@
+{
+ "corrections": [
+  {
+   "page": "s065",
+   "was": "of the Kalakaua dynasty.",
+   "now": "of the Kalakaua dynasty,",
+   "why": "a worn comma: its head and tail printed, the middle did not; same in both copies"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s065",
+   "text": "dynasty, These",
+   "note": "a worn comma that can pass for a full stop, in both copies"
+  },
+  {
+   "page": "s042",
+   "text": "lay in state",
+   "note": "the a did not print in the main scan; it is there in the BYU Hawaii copy"
+  }
+ ]
+}

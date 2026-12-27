@@ -1,0 +1,9 @@
+# How the website is hosted: the files in site/, plus functions/ for reader reports.
+name = "twice-read"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "twice-read-reports"
+database_id = "2a4ae03a-95ef-4980-82ca-67c9dd4535e3"

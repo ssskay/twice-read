@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: A mistake in a book
+    url: https://twice-read.pages.dev/
+    about: Open the book, select the words and choose "Report a mistake".
+  - name: Let your AI agent check a page
+    url: https://twice-read.pages.dev/help
+    about: One line to paste.

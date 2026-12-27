@@ -1,0 +1,54 @@
+{
+ "corrections": [
+  {
+   "page": "s035",
+   "was": "_BY THE SEA._",
+   "now": "_BY THE SEA_.",
+   "why": "rule 11: italics close before the full stop",
+   "found_by": "audit round 2, gpt-6.2-sol; two referees agreed (t038)"
+  },
+  {
+   "page": "s039",
+   "was": "_UP THE VALE OF NUUANU._",
+   "now": "_UP THE VALE OF NUUANU_.",
+   "why": "rule 11: italics close before the full stop",
+   "found_by": "audit round 2, gpt-6.2-sol; two referees agreed (t040)"
+  },
+  {
+   "page": "s057",
+   "was": "undimmed eye-glass",
+   "now": "undimmed eyeglass",
+   "why": "split at a line end; the book prints eyeglass unbroken on s252 (rule 4)",
+   "found_by": "audit round 2 script check"
+  },
+  {
+   "page": "s129",
+   "was": "last small-pox plague",
+   "now": "last smallpox plague",
+   "why": "split at a line end; the book prints smallpox unbroken 5 times (rule 4)",
+   "found_by": "audit round 2 script check"
+  },
+  {
+   "page": "s089",
+   "was": "fishified; and may",
+   "now": "fishified, and may",
+   "why": "the upper dot is a brown paper speck; the comma is black ink. The first two referees had split (s089-01)",
+   "found_by": "dots.mocr local reader, then a colour check of the full-resolution scan"
+  },
+  {
+   "page": "s280",
+   "was": "\"Kanáka women",
+   "now": "\"Kanaka women",
+   "why": "the mark is a small round brownish speck; every other Kanaka in the book is plain. The first referees were offered only two accented spellings (Kanáka, Kanāka)",
+   "found_by": "dots.mocr local reader, then a colour check of the full-resolution scan. Less certain than s089"
+  },
+  {
+   "page": "s154",
+   "was": "specialty of theMason Rouge",
+   "now": "specialty of the Mason Rouge",
+   "why": "rule 27 (version 3): a space the printer left out is put back. \"Mason\" is kept as printed, though s157 has \"Maison Rouge\"",
+   "found_by": "audit round 2, an officer"
+  }
+ ],
+ "low_confidence": []
+}

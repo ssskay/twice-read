@@ -1,0 +1,68 @@
+{
+ "corrections": [
+  {
+   "page": "s004",
+   "was": "Committee\n\nRepresenting\n\nThe Territory of Hawaii\n\nThe Chamber of Commerce\n\nThe Merchants' Association\n\nHonolulu, T. H.,",
+   "now": "Committee\nRepresenting\nThe Territory of Hawaii\nThe Chamber of Commerce\nThe Merchants' Association\nHonolulu, T. H.",
+   "why": "one block; no comma printed at the end; both referees agree"
+  },
+  {
+   "page": "s022",
+   "was": "over thc cliff",
+   "now": "over the cliff",
+   "why": "worn type: the letter's thin stroke is gone; only one reading fits (rule 25)"
+  },
+  {
+   "page": "s034",
+   "was": "wife and thc new",
+   "now": "wife and the new",
+   "why": "worn type: the letter's thin stroke is gone; only one reading fits (rule 25)"
+  },
+  {
+   "page": "s036",
+   "was": "favorite sister,. she",
+   "now": "favorite sister, she",
+   "why": "a second mark after the comma, taken as a speck; the auditor and one referee leave it out"
+  },
+  {
+   "page": "s039",
+   "was": "it was thc kiss",
+   "now": "it was the kiss",
+   "why": "worn type: the letter's thin stroke is gone; only one reading fits (rule 25)"
+  },
+  {
+   "page": "s051",
+   "was": "[blank page]",
+   "now": "",
+   "why": "a page of photographs with no words"
+  },
+  {
+   "page": "s066",
+   "was": "Gurrey, Jr.\nInitials",
+   "now": "Gurrey, Jr. Initials",
+   "why": "one printed line; both referees agree"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s018",
+   "text": "powerful chief",
+   "note": "a thin stroke between the words; may be a hyphen"
+  },
+  {
+   "page": "s036",
+   "text": "favorite sister, she",
+   "note": "a dot after the comma"
+  },
+  {
+   "page": "s058",
+   "text": "common-moners",
+   "note": "split over two pages, printed common- and moners; joined as printed: commonmoners"
+  },
+  {
+   "page": "s034, s035",
+   "text": "picture captions",
+   "note": "cut off by the scan; names taken from the book's list of illustrations"
+  }
+ ]
+}

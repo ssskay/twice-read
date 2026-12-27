@@ -1,0 +1,22 @@
+{
+ "paper": "#ff9cc2",
+ "hero": [
+  {
+   "art": "cover-picture"
+  }
+ ],
+ "art": [
+  {
+   "from": "../cover-small.jpg",
+   "to": "cover-picture",
+   "ink": "#5b0f3c",
+   "caption": "The drawing on the cover",
+   "crop": [
+    0.115,
+    0.17,
+    0.885,
+    0.905
+   ]
+  }
+ ]
+}

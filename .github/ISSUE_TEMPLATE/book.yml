@@ -1,0 +1,19 @@
+name: Suggest a book
+description: An out-of-copyright book that has no proper ebook yet
+labels: [book]
+body:
+  - type: input
+    id: title
+    attributes: { label: Title, author and year }
+    validations: { required: true }
+  - type: input
+    id: scan
+    attributes: { label: Scan at the Internet Archive, placeholder: "https://archive.org/details/..." }
+    validations: { required: true }
+  - type: input
+    id: rights
+    attributes: { label: HathiTrust record that lists this edition as public domain, placeholder: "https://catalog.hathitrust.org/Record/..." }
+    validations: { required: true }
+  - type: textarea
+    id: why
+    attributes: { label: Why this one? }

@@ -1,0 +1,22 @@
+{
+ "paper": "#bda8f5",
+ "hero": [
+  {
+   "art": "queen"
+  }
+ ],
+ "art": [
+  {
+   "from": "s010-1.jpg",
+   "to": "queen",
+   "ink": "#2f0f57",
+   "caption": "Liliuokalani, as Hawaii’s Queen",
+   "crop": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  }
+ ]
+}

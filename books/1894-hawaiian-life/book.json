@@ -1,0 +1,47 @@
+{
+ "title": "Hawaiian Life: Being Lazy Letters from Low Latitudes",
+ "author": "Charles Warren Stoddard",
+ "year": 1894,
+ "publisher": "F. Tennyson Neely, Chicago and New York",
+ "shelf": "Hawaiʻi",
+ "blurb": "Thirty-one letters about Honolulu, the countryside, plantation days and a trip up Haleakala.",
+ "language": "en",
+ "scan": {
+  "id": "hawaiianlifebein00stodrich",
+  "url": "https://archive.org/details/hawaiianlifebein00stodrich",
+  "copy": "University of California"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/001873405"
+ },
+ "made": {
+  "pages": 287,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-5.6-sol",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 205,
+  "spots_settled": 119,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 284,
+  "planted_caught": 282,
+  "proofread_by_a_person": false
+ },
+ "words": 51751,
+ "files": {
+  "book.epub": "3d1c0ec308ffb25c111e870e59dd9b345f7072e9e8b2a4e67108330f00effabb",
+  "book.txt": "634333fe9b55fd0db3ba065870070d32db06ed38de95871f43a2a857a7aeaa06"
+ },
+ "license": "CC0-1.0"
+}

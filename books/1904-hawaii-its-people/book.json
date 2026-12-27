@@ -1,0 +1,49 @@
+{
+ "title": "Hawaii, Its People, Their Legends",
+ "author": "Emma Metcalf Nakuina",
+ "year": 1904,
+ "publisher": "Hawaii Promotion Committee, Honolulu",
+ "shelf": "Hawaiʻi",
+ "blurb": "Legends of Pele, Nuuanu and the chiefs, told by the daughter of a Hawaiian chiefess. With photographs.",
+ "language": "en",
+ "scan": {
+  "id": "hawaiiitspeoplet00nakuiala",
+  "url": "https://archive.org/details/hawaiiitspeoplet00nakuiala",
+  "copy": "University of California"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/007646039"
+ },
+ "made": {
+  "pages": 63,
+  "pages_without_text": [
+   "s051"
+  ],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-5.6-sol",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 35,
+  "spots_settled": 87,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 128,
+  "planted_caught": 128,
+  "proofread_by_a_person": false
+ },
+ "words": 12809,
+ "files": {
+  "book.epub": "1bccd1d5d14be144f29b9ad28d83a22990e5b90b5b81823265c8f60ab8b006db",
+  "book.txt": "c58b17d5f79b6efa4a7208d3dd4fbf63e5574480a34af8e05deaecbd3654c911"
+ },
+ "license": "CC0-1.0"
+}

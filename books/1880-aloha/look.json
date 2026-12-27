@@ -1,0 +1,34 @@
+{
+ "paper": "#ff8a63",
+ "hero": [
+  {
+   "art": "palm"
+  }
+ ],
+ "art": [
+  {
+   "from": "frontispiece.jpg",
+   "to": "palm",
+   "ink": "#16324f",
+   "caption": "King and Coco Palm, Honolulu",
+   "crop": [
+    0.03,
+    0.02,
+    0.97,
+    0.98
+   ]
+  },
+  {
+   "from": "kaawaloa.jpg",
+   "to": "kaawaloa",
+   "ink": "#111111",
+   "caption": "Kaawaloa",
+   "crop": [
+    0.02,
+    0.03,
+    0.98,
+    0.97
+   ]
+  }
+ ]
+}

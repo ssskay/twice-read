@@ -1,0 +1,44 @@
+{
+ "corrections": [
+  {
+   "page": "s184",
+   "was": "Kiwa lao':",
+   "now": "Ki wa la o':",
+   "why": "four syllables set close to fit the line, as in the rest of the glossary; one referee read it so"
+  },
+  {
+   "page": "s125",
+   "was": "His prime minister was Kalanimoku.",
+   "now": "His prime minister was Kalanimoku,",
+   "why": "a broken comma, damaged the same way in both copies; the sentence goes on at the top of the next page. The director had first called it a full stop"
+  },
+  {
+   "page": "s135",
+   "was": "\"Thunder of Maui\"_",
+   "now": "\"Thunder of Maui_\"",
+   "why": "the closing quotation mark stands outside the italics, as in the other headings; auditor and both referees agree"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s125",
+   "text": "was Kalanimoku,",
+   "note": "broken mark at the end of the page; a comma by its place in the sentence"
+  },
+  {
+   "page": "s158",
+   "text": "Pele's fire. (Leads",
+   "note": "the foot of the line is damaged; could be a comma"
+  },
+  {
+   "page": "s184",
+   "text": "Ki wa la o':",
+   "note": "set very close; could be Kiwa lao"
+  },
+  {
+   "page": "s188",
+   "text": "Kamehameha V, 31, 160",
+   "note": "the comma is broken and looks like a full stop in this scan"
+  }
+ ]
+}

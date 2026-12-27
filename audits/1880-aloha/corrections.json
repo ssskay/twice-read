@@ -1,0 +1,61 @@
+{
+ "corrections": [
+  {
+   "page": "s042",
+   "was": "_e. g._",
+   "now": "_e. g_.",
+   "why": "italics close before the last full stop (rule 11); both referees agree"
+  },
+  {
+   "page": "s086",
+   "was": "The regular beat ing",
+   "now": "The regular beating",
+   "why": "the word is split at a line end and the printer left out the hyphen; the line break is not a space"
+  },
+  {
+   "page": "s102",
+   "was": "_i. e._",
+   "now": "_i. e_.",
+   "why": "same; both referees agree"
+  },
+  {
+   "page": "s139",
+   "was": "Seems to me that's what",
+   "now": "Seems to me that 's what",
+   "why": "the contraction is printed with a gap (rule 10); both referees agree"
+  },
+  {
+   "page": "s179",
+   "was": "the coeo palm",
+   "now": "the coco palm",
+   "why": "a brown stain fills the c; the auditor and one referee read coco"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s086",
+   "text": "at anchor",
+   "note": "a short dark mark stands between the words; it may be a hyphen"
+  },
+  {
+   "page": "s217",
+   "text": "world's",
+   "note": "the o is broken and looks like a c"
+  },
+  {
+   "page": "s141",
+   "text": "Maiden's Hair",
+   "note": "extra dot over the i, taken as a speck; both referees read a printed mark"
+  },
+  {
+   "page": "s146",
+   "text": "the Greek word",
+   "note": "typed without italics; Greek type slants"
+  },
+  {
+   "page": "s142",
+   "text": "How d'you do",
+   "note": "the second gap is narrower than the first"
+  }
+ ]
+}

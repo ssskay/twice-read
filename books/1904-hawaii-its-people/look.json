@@ -1,0 +1,34 @@
+{
+ "paper": "#79c3f2",
+ "hero": [
+  {
+   "art": "author"
+  }
+ ],
+ "art": [
+  {
+   "from": "s006-1.jpg",
+   "to": "author",
+   "ink": "#1a1f66",
+   "caption": "Emma Metcalf Nakuina",
+   "crop": [
+    0.03,
+    0.02,
+    0.97,
+    0.98
+   ]
+  },
+  {
+   "from": "s027-1.jpg",
+   "to": "musical-club",
+   "ink": "#1a1f66",
+   "caption": "Hawaiian Musical Club",
+   "crop": [
+    0.04,
+    0.05,
+    0.955,
+    0.92
+   ]
+  }
+ ]
+}

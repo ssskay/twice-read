@@ -1,0 +1,103 @@
+{
+ "paper": "#ffb71b",
+ "hero": [
+  {
+   "art": "scraper",
+   "left": -10,
+   "top": -3,
+   "width": 108
+  },
+  {
+   "art": "kiokio",
+   "left": 22,
+   "top": 47,
+   "width": 80
+  },
+  {
+   "art": "fishhook",
+   "left": -24,
+   "top": 56,
+   "width": 44
+  }
+ ],
+ "art": [
+  {
+   "from": "s043-1.jpg",
+   "to": "scraper",
+   "ink": "#1f2a6b",
+   "caption": "Shell scraper",
+   "crop": [
+    0,
+    0.06,
+    1,
+    1
+   ]
+  },
+  {
+   "from": "s100-1.jpg",
+   "to": "kiokio",
+   "ink": "#c8231c",
+   "caption": "Kiokio"
+  },
+  {
+   "from": "s042-2.jpg",
+   "to": "fishhook",
+   "ink": "#111111",
+   "caption": "Bone fishhook"
+  },
+  {
+   "from": "s048-1.jpg",
+   "to": "canoes",
+   "ink": "#14304f",
+   "caption": "Outrigger canoes",
+   "crop": [
+    0.035,
+    0.035,
+    0.965,
+    0.965
+   ]
+  },
+  {
+   "from": "s038-1.jpg",
+   "to": "breadfruit",
+   "ink": "#0f3d2a",
+   "caption": "Breadfruit",
+   "crop": [
+    0.035,
+    0.035,
+    0.965,
+    0.965
+   ]
+  },
+  {
+   "from": "s055-1.jpg",
+   "to": "mud-hen",
+   "ink": "#3a1040",
+   "caption": "Alae, or mud hen",
+   "crop": [
+    0.035,
+    0.035,
+    0.965,
+    0.965
+   ]
+  },
+  {
+   "from": "s077-1.jpg",
+   "to": "feather-capes",
+   "ink": "#111111",
+   "caption": "Feather capes and leis",
+   "crop": [
+    0.035,
+    0.035,
+    0.965,
+    0.965
+   ]
+  },
+  {
+   "from": "s128-1.jpg",
+   "to": "flag",
+   "ink": "#1f2a6b",
+   "caption": "The Hawaiian flag"
+  }
+ ]
+}

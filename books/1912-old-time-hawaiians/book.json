@@ -1,0 +1,47 @@
+{
+ "title": "Old Time Hawaiians and Their Work",
+ "author": "Mary S. Lawrence",
+ "year": 1912,
+ "publisher": "Ginn and Company, Boston",
+ "shelf": "Hawaiʻi",
+ "blurb": "A school book on fishing, canoe building, farming, tapa and featherwork, and the lives of famous chiefs. With pictures.",
+ "language": "en",
+ "scan": {
+  "id": "oldtimehawaiians00lawriala",
+  "url": "https://archive.org/details/oldtimehawaiians00lawriala",
+  "copy": "University of California"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/001261347"
+ },
+ "made": {
+  "pages": 181,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-5.6-sol",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 90,
+  "spots_settled": 226,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 245,
+  "planted_caught": 244,
+  "proofread_by_a_person": false
+ },
+ "words": 37120,
+ "files": {
+  "book.epub": "1673684c0f197f3bbb010f75828e85cb929cf4e43aaa7005b2131e9431c7f9bb",
+  "book.txt": "3d3adf06697832c34d27baa88910e8ea8f2673839d9cf247a025d75fb200672d"
+ },
+ "license": "CC0-1.0"
+}

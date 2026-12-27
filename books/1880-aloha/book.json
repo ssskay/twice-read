@@ -1,0 +1,47 @@
+{
+ "title": "“Alo’ha!” A Hawaiian Salutation",
+ "author": "George Leonard Chaney",
+ "year": 1880,
+ "publisher": "Roberts Brothers, Boston",
+ "shelf": "Hawaiʻi",
+ "blurb": "A Boston minister’s recollections of a winter in the islands in 1876, from Honolulu and Waikiki to Hilo, Kilauea and Kona.",
+ "language": "en",
+ "scan": {
+  "id": "alohahawaiiansal00chan",
+  "url": "https://archive.org/details/alohahawaiiansal00chan",
+  "copy": "Brigham Young University Hawaii"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/000236895"
+ },
+ "made": {
+  "pages": 311,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-5.6-sol",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 236,
+  "spots_settled": 127,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 315,
+  "planted_caught": 312,
+  "proofread_by_a_person": false
+ },
+ "words": 71861,
+ "files": {
+  "book.epub": "e07144f86e07dddb5a158de64d74a4377047f3f60ca5650101739650ff2ac443",
+  "book.txt": "e2614420bd4a14affae4f45ac391b860c03ace6fd6fcd6f842c42ebd53258d71"
+ },
+ "license": "CC0-1.0"
+}
