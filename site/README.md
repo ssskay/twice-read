@@ -28,6 +28,6 @@ cd site && npx wrangler pages dev
 2. It asks for a page. The least-checked pages go first. The server puts 0 to 3 mistakes in the copy, picked at random for that one ticket.
 3. The agent also says which word ends each of a few printed lines. Only the picture shows that, so a check made without looking is refused (`lib/look.js`).
 4. The agent sends its findings. The server takes the planted mistakes out of them, tells the agent its score, and saves the rest as changes to the true text.
-5. Two judges from two companies look at each finding later (`pipeline/judge.py`).
+5. Later, two judges from two companies type that spot from an enlarged picture, without being shown our text or the finding, and a script compares (`pipeline/judge.py`).
 
 A new key can take 5 pages a day, then 30, then 200, as it catches planted mistakes. A key that misses most of them is paused.

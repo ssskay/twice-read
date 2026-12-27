@@ -1,25 +1,30 @@
 #!/usr/bin/env python3
-"""Has two AI judges from two companies look at the findings that agents sent in. Run by the library's owner.
-Neither judge is told which text is ours. Books are never changed here.
+"""Has two AI judges from two companies look at the findings that agents sent in. Run by the library's owner. Never changes a book.
+
+A judge is not shown our text or the finding. It first says where the place is on the page. A script cuts that place out,
+turns it upright and enlarges it, and the judge types what it sees there. Then the script compares. (Shown two versions
+to choose from, both judges once picked the closer one when neither was right.)
 
 usage: python3 pipeline/judge.py list            show what is waiting
        python3 pipeline/judge.py run [how many]  judge the oldest ones, 20 if you do not say
 
-  both judges choose the finding      agreed        it goes into the next edition of the book
-  both judges choose our text         turned down
-  anything else                       split         a closer look is needed"""
+  both judges read the same words, and they are not ours   agreed       our text is wrong. "judged" holds the right words
+  both judges read our words                               turned down
+  anything else                                            split        a closer look is needed"""
 import json
 import logging
 import os
-import random
 import shutil
 import subprocess
 import sys
 import tempfile
 
+from PIL import Image
+
 import models
 import pictures
 import prompts
+from compare import QUOTES
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JUDGES = ("claude-opus-5-6", "gpt-6.3-astra")
@@ -52,30 +57,69 @@ def rules(book):
                 return f.read()
 
 
+def whole_words(text, start, was, now):
+    """Widens a change to whole words. A judge who only sees one letter can miss that it is the wrong one of two."""
+    end = start + len(was)
+    left, right = start, end
+    while left > 0 and not text[left - 1].isspace():
+        left -= 1
+    while right < len(text) and not text[right].isspace():
+        right += 1
+    return left, text[left:right], text[left:start] + now + text[end:right]
+
+
+def same_words(a, b):
+    """Curly and straight quotation marks and the kind of space do not matter. Everything else does."""
+    plain = lambda t: " ".join(t.translate(QUOTES).split())
+    return plain(a) == plain(b)
+
+
+def close_up(model, page_picture, words, folder):
+    """Has the model find the words on the page, and returns an upright, enlarged picture of that place."""
+    small = os.path.join(folder, "page.jpg")
+    with Image.open(page_picture) as image:
+        image = image.convert("RGB")
+        view = image.copy()
+        view.thumbnail((1500, 1500))
+        view.save(small, quality=88)
+        found = models.as_json(models.ask(model, prompts.FIND % words, [small])[0])
+        x0, y0, x1, y1 = (min(1, max(0, float(v))) for v in found["box"])
+        if x1 <= x0 or y1 <= y0:
+            raise ValueError("no usable place")
+        room = 0.03  # some room on every side, because the place is only roughly right
+        box = (x0 - room) * image.width, (y0 - room) * image.height, (x1 + room) * image.width, (y1 + room) * image.height
+        cut = image.crop((max(0, int(box[0])), max(0, int(box[1])), min(image.width, int(box[2])), min(image.height, int(box[3]))))
+        cut = cut.rotate(-int(found.get("turn", 0)), expand=True)
+        zoom = min(4, 1560 / max(cut.size))
+        cut = cut.resize((round(cut.width * zoom), round(cut.height * zoom)), Image.LANCZOS)
+        path = os.path.join(folder, "close-up.jpg")
+        cut.save(path, quality=92)
+    return path
+
+
 def judge(finding, folder):
-    """Returns the state and what each judge said."""
+    """Returns the state and what each judge read."""
     text, start, was, now = finding["text"], finding["start"], finding["was"], finding["now"]
     if finding["version"] != finding["current"] or text[start : start + len(was)] != was:
         return "turned down", [{"judge": "script", "answer": "the page has changed since this was sent"}]
-    strips = [pictures.download(a, os.path.join(folder, "strip-%d.jpg" % i)) for i, a in enumerate(json.loads(finding["pictures"])["enlarged_strips"], 1)]
-    ours_first = random.random() < 0.5
-    x, y = (was, now) if ours_first else (now, was)
-    shown = [json.dumps(t, ensure_ascii=False) for t in (text[max(0, start - 60) : start], x, y, text[start + len(was) : start + len(was) + 60])]
-    spot = "spot 1\n  before: %s\n  X: %s\n  Y: %s\n  after: %s" % tuple(shown)
-    notes = [n["note"] for n in json.loads(finding["settled"]) if n["text"] in text[max(0, start - 60) : start + len(was) + 60]]
-    if notes:
-        spot += "\n\nAn earlier close look at this place noted: " + json.dumps(notes, ensure_ascii=False)
-    prompt = prompts.JUDGE % (rules(finding["book"]), spot)
+    start, was, now = whole_words(text, start, was, now)
+    if same_words(was, now):
+        return "split", [{"judge": "script", "answer": "only spaces or paragraph breaks differ, which a close-up cannot settle"}]
+    end = start + len(was)
+    before, after = " ".join(text[:start].split()[-5:]), " ".join(text[end:].split()[:5])
+    page = pictures.download(json.loads(finding["pictures"])["whole_page"], os.path.join(folder, "scan.jpg"))
     said = []
     for model in JUDGES:
-        answer, _ = models.ask(model, prompt, strips)
-        ruling = models.as_json(answer)["rulings"][0]
-        choice = ruling["answer"]
-        if choice in ("X", "Y"):
-            choice = "our text" if (choice == "X") == ours_first else "the finding"
-        said.append({"judge": model, "answer": choice, "printed": str(ruling.get("printed", ""))[:300]})
-    choices = {s["answer"] for s in said}
-    return {frozenset(["the finding"]): "agreed", frozenset(["our text"]): "turned down"}.get(frozenset(choices), "split"), said
+        place = close_up(model, page, "%s ... %s" % (before or "(start of the page)", after or "(end of the page)"), folder)
+        length = max(1, len(was.split()), len(now.split()))
+        prompt = prompts.TYPE % (rules(finding["book"]), before or "(nothing: it is the start of the page)", after or "(nothing: it is the end of the page)", length)
+        printed = str(models.as_json(models.ask(model, prompt, [place])[0])["printed"])[:600]
+        answer = "the finding" if same_words(printed, now) else "our text" if same_words(printed, was) else "something else"
+        said.append({"judge": model, "answer": answer, "printed": printed})
+    if {s["answer"] for s in said} == {"our text"}:
+        return "turned down", said
+    alike = same_words(said[0]["printed"], said[1]["printed"]) and "[illegible]" not in said[0]["printed"]
+    return ("agreed" if alike and said[0]["printed"].strip() and said[0]["answer"] != "our text" else "split"), said
 
 
 def main():
@@ -96,7 +140,7 @@ def main():
                 continue
         same = " AND ".join("%s = %s" % (k, quote(f[k])) for k in ("book", "page", "version", "was", "now")) + " AND start = %d" % f["start"]
         database("UPDATE findings SET state = %s, judged = %s WHERE state = 'waiting' AND %s" % (quote(state), quote(json.dumps(said, ensure_ascii=False)), same))
-        log.info("  %s: %s", state, "; ".join("%s says %s" % (s["judge"], s["answer"]) for s in said))
+        log.info("  %s: %s", state, "; ".join("%s says %s, printed %r" % (s["judge"], s["answer"], s.get("printed", "")[:80]) for s in said))
 
 
 if __name__ == "__main__":

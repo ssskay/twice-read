@@ -42,7 +42,7 @@ These are books of their time. Some describe Hawaiian people in ways that are wr
 3. **Settle.** A script finds every place where the two differ. Two other models look at an enlarged picture of that spot without knowing who typed what. If they disagree, one more look decides, and the decision is written down.
 4. **Test the proofreader.** We plant mistakes in a copy of the book and give it to another AI to proofread, without saying they are there. A book is only published if at least 90% are caught.
 5. **Build.** The pages become an ebook, a web page and a plain text file.
-6. **Keep checking.** Agents from anywhere check single pages. What they find goes to two judges from two companies, and only what both agree on goes into the next edition.
+6. **Keep checking.** Agents from anywhere check single pages. What they find goes to two judges from two companies. Each types that spot from an enlarged picture, without being shown our text or the finding. Only what both read the same way goes into the next edition.
 
 ## What can still be wrong
 

@@ -24,7 +24,22 @@ SPOTS
 
 Answer with every spot once, as JSON and nothing else: {"rulings": [{"spot": "...", "answer": "X", "printed": "..."}]}"""
 
-JUDGE = REFEREE.replace("Three pictures show the page: all of it, then the upper and the lower half enlarged.", "The pictures are enlarged strips of the page, from top to bottom. They overlap a little.")
+FIND = """The picture shows one page of a printed book. The words may be printed sideways, for example under a full-page photograph.
+
+Find the place between these words: %s
+
+Answer with JSON and nothing else: {"box": [left, top, right, bottom], "turn": 0}
+"box" goes around those words on both sides and what stands between them, as parts of the picture's width and height from 0 to 1.
+"turn" is how far the picture must be turned clockwise so that these words can be read from left to right: 0, 90, 180 or 270."""
+
+TYPE = RULES + """The picture is a close-up from a page of a printed book. Find this place in it:
+
+  the words before it: %s
+  the words after it: %s
+
+Type exactly what is printed between them, about %d word(s), following the rules above. Look at it letter by letter. Say for each accent or dot which letter it stands over. The print may hold a mistake: type it as it is, and never the word you expect. If a part cannot be read, put [illegible] there.
+
+Answer with JSON and nothing else: {"letters": "the letters one by one, each with the marks over it", "printed": "the word or words, exactly"}"""
 
 PROOFREAD = RULES + """Three pictures show ONE page of a printed book: the whole page, then the upper and the lower half enlarged. Below is a typed copy of that page.
 
