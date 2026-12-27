@@ -39,3 +39,15 @@ Compare the copy with the print, letter by letter and mark by mark, from the fir
 ---- END OF TYPED COPY ----
 
 For each mistake give "was": a few words copied exactly from the typed copy, enough to appear there only once; "now": the same words as printed; "why": what you see. One mistake for each entry. Answer with JSON and nothing else: {"findings": [{"was": "...", "now": "...", "why": "..."}]}"""
+
+CHECK = (
+    PROOFREAD.replace("Three pictures show ONE page of a printed book: the whole page, then the upper and the lower half enlarged.", "The pictures are enlarged strips of ONE page of a printed book, from top to bottom. They overlap a little.")
+    .replace("For each mistake give", """These places were looked at closely before. Do not report them:
+%s
+
+One more question. For each entry below, find the line in the picture that starts with those words, and give the last word on that same printed line. The typed copy runs lines together, so only the picture shows this.
+%s
+
+For each mistake give""")
+    .replace('{"findings": [{', '{"line_ends": ["...", "..."], "findings": [{')
+)

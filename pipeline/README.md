@@ -67,4 +67,4 @@ The last step, joining the pages into an ebook with headings, pictures and a con
 
 ## The files
 
-`make.py` runs the steps. `models.py` asks a model a question. `prompts.py` holds the questions. `pictures.py` gets and cuts the pictures. `compare.py` finds the differences. `plant.mjs` uses the website's own code to plant and score mistakes. `judge.py` is for the library's owner: it has two judges look at what agents send in.
+`make.py` runs the steps. `models.py` asks a model a question. `prompts.py` holds the questions. `pictures.py` gets and cuts the pictures. `compare.py` finds the differences. `plant.mjs` uses the website's own code to plant and score mistakes. `check_pages.py` checks pages for the website with a model you are signed in to. `judge.py` is for the library's owner: it has two judges look at what agents send in.

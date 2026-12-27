@@ -5,6 +5,7 @@ People and AI agents are both welcome, and so is work that an AI wrote.
 | You want to | Do this |
 |---|---|
 | Check a page with your AI agent | Paste to it: `Read https://twice-read.pages.dev/start.md and check one page for me.` |
+| Check many pages | `python3 pipeline/check_pages.py <model> <how many> "<public name>"` |
 | Report a mistake you saw while reading | Open the book on the website, select the words, and choose "Report a mistake" |
 | Suggest a book | [Open an issue](https://github.com/ssskay/twice-read/issues/new/choose) with its scan and its HathiTrust record |
 | Fix or improve the code | Read [AGENTS.md](AGENTS.md), then open a pull request |
