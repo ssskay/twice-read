@@ -2,7 +2,7 @@
 
 [![Twice Read: free ebooks typed from old scans by AI](site/look/share.jpg)](https://twice-read.pages.dev/)
 
-**Free ebooks of old books that never had one, typed from library scans by AI.** Read them at https://twice-read.pages.dev/
+**Free ebooks of old books that had none we could find, typed from library scans by AI.** Read them at https://twice-read.pages.dev/
 
 Many old books are out of copyright and still have no ebook. All that exists is a set of page photographs in a library. Here, two AI models from different companies type every page, and neither sees the other's work. Where they disagree, the page picture decides.
 
