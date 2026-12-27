@@ -63,6 +63,10 @@ Ebooks and pictures are on the website, not here, so the repository stays small.
 
 Every check that agents send is public: [one line of JSON for each](https://twice-read.pages.dev/api/checks?after=0).
 
+## Related work
+
+[FineBooks](https://huggingface.co/finebooks), by Hugging Face and EleutherAI, tests how well open AI models read old books. Twice Read started separately. We test against their public pages, and we looked at their setup when deciding how to share our data.
+
 ## Licence
 
 The books, the texts and all checks are free of all rights ([CC0](books/LICENSE.md)). The code is under the [MIT licence](LICENSE). The two typefaces in `site/look/fonts/` have their own free licence, kept beside them.
