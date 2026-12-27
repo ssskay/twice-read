@@ -29,8 +29,8 @@ def sha(text):
 
 
 def on_battery():
-    """True on a Mac laptop that is not plugged in."""
-    if not shutil.which("pmset"):
+    """True on a Mac laptop that is not plugged in. Set ON_BATTERY=ok to run anyway."""
+    if not shutil.which("pmset") or os.environ.get("ON_BATTERY") == "ok":
         return False
     return "discharging" in subprocess.run(["pmset", "-g", "batt"], capture_output=True, text=True).stdout
 
@@ -103,6 +103,8 @@ def _codex(model, prompt, pictures, folder, run, record):
 
 
 def _good(done):
+    if "unknown option" in (done.stderr or ""):
+        raise RuntimeError("%s is too old for this. Update it. (%s)" % (done.args[0], done.stderr.strip()[-120:]))
     if done.returncode:
         raise RuntimeError((done.stderr or done.stdout).strip()[-300:] or "the program stopped with code %d" % done.returncode)
     return done
