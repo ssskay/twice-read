@@ -1,0 +1,42 @@
+PAGE
+Cocoanut Pudding | 88
+Delicious Pudding | 86
+Delicate Rice Pudding | 88 and 91
+English Plum Pudding | 94
+Fig Pudding | 88
+Indian Pudding | 90
+Indian Pudding (delicate) | 90
+Monterey Pudding | 86
+Mango Brown Betty | 93
+Mrs. Sarah Gilman's Pudding | 89
+Peach Pudding | 93
+Pot Pie of Ohia | 93
+Pineapple Tapioca | 91
+Prune Whip | 91
+Poor Man's Pudding | 90
+Puff Pudding | 89
+Queens' Pudding | 87
+Souffle Pudding | 94
+Spiced Pudding | 89
+Snow Pudding | 87
+Suet Pudding | 87
+Sago and Strawberry Pudding | 90
+
+DESSERTS.
+
+Apple Snow | 97
+Banana Cream | 56
+Baked Papaia | 97
+Caramel Custard | 100
+Chocolate Cream | 100
+Chocolate Blancmange | 96
+Germea Puffs | 99
+Guava Whips | 97
+Lemon Jelly | 96
+Mango Meringue | 98
+Mango Pudding | 97
+Meringue of Papaia | 97
+Royal Cream | 99
+Orange Meringue | 98
+Peach Meringue | 98
+Strawberry Cream | 100

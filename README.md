@@ -25,6 +25,7 @@ Pull requests are welcome for the code, the rules and new books, also when an AI
 <!-- SHELF: written by site/build.py, do not edit by hand -->
 | Book | Author | Year | Pages |
 |---|---|---|---|
+| [The Hawaiian Guide Book, for Travelers](https://twice-read.pages.dev/1875-hawaiian-guide-book/) | Henry M. Whitney | 1875 | 162 |
 | [“Alo’ha!” A Hawaiian Salutation](https://twice-read.pages.dev/1880-aloha/) | George Leonard Chaney | 1880 | 311 |
 | [King Kalakaua’s Tour Round the World: A Sketch of Incidents of Travel](https://twice-read.pages.dev/1881-king-kalakauas-tour/) | Pacific Commercial Advertiser Company | 1881 | 74 |
 | [Hawaiian Life: Being Lazy Letters from Low Latitudes](https://twice-read.pages.dev/1894-hawaiian-life/) | Charles Warren Stoddard | 1894 | 287 |
@@ -35,6 +36,7 @@ Pull requests are welcome for the code, the rules and new books, also when an AI
 | [Hawaii: Scenes and Impressions](https://twice-read.pages.dev/1916-hawaii-scenes-and-impressions/) | Katharine Fullerton Gerould | 1916 | 215 |
 | [Reminiscences of Old Hawaii](https://twice-read.pages.dev/1916-reminiscences-of-old-hawaii/) | Sereno Edwards Bishop | 1916 | 69 |
 | [The Passing of Liliuokalani](https://twice-read.pages.dev/1918-passing-of-liliuokalani/) | William C. Hodges, Jr. | 1918 | 69 |
+| [Hawaiian Cook Book](https://twice-read.pages.dev/1920-hawaiian-cook-book/) | Womans’ Society of Central Union Church | 1920 | 134 |
 | [Okashimi: 可笑味, a storybook of jokes and drawings](https://twice-read.pages.dev/1921-okashimi/) | Okamoto Ippei | 1921 | 64 |
 | [With Lord Byron at the Sandwich Islands in 1825](https://twice-read.pages.dev/1922-with-lord-byron-at-the-sandwich-islands/) | James Macrae | 1922 | 89 |
 <!-- /SHELF -->

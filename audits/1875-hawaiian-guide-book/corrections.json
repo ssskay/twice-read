@@ -1,0 +1,34 @@
+{
+ "corrections": [
+  {
+   "page": "s051",
+   "was": "two miles of tho summit",
+   "now": "two miles of the summit",
+   "why": "a worn e: its cross bar shows when enlarged; the auditor and one referee"
+  },
+  {
+   "page": "s088",
+   "was": "withdrawn, cov",
+   "now": "withdrawn; cov",
+   "why": "a printed semicolon; the auditor and both referees"
+  },
+  {
+   "page": "s131",
+   "was": "1,839,620\nPrincipal articles of export, 1874:\nSugar",
+   "now": "1,839,620\n\nPrincipal articles of export, 1874:\n\nSugar",
+   "why": "a line of its own between two parts of the table; the auditor and both referees"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s122",
+   "text": "A family, in the country",
+   "note": "comma or semicolon: a faint small dot above the comma"
+  },
+  {
+   "page": "s132",
+   "text": "301,625 00",
+   "note": "the last figure is smudged: 00 or 09"
+  }
+ ]
+}

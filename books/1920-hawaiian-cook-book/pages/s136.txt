@@ -1,0 +1,42 @@
+PAGE
+Fish to Bake | 10
+Fish to Boil | 11
+Fish to Steam | 11
+Fish to Fry | 11
+Fish to Fillet | 17
+Hawaiian Methods | 12
+Hinana | 24
+Hee or Squid | 9
+Kawakawa | 24
+Kumu | 23
+Lobster Cutlet | 32
+Lobster Faroii | 32
+Lobster Broiled | 32
+Lobster Boiled | 31
+Lobster Steamed | 31
+Mullet | 23
+Mullet Boiled | 22
+Mullet in Ti Leaves | 22
+Mullet Hawaiian Style | 21
+Mullet Spanish Style | 21
+Moi | 23
+Moi a la Spanish | 23
+Opihi | 30
+Pickled Salmon | 11
+Salmon Loaf | 28
+Salmon Puffs | 29
+Salmon Steak | 29
+Stuffing for Fish | 10
+Ulua (steamed) | 24
+Ulaula | 23
+
+COLD FISH COOKERY.
+
+Creamed Salmon | 36
+Creamed Fish | 14
+Creamed Fish in Ramekins | 14
+Codfish Balls | 37
+Codfish Balls | 13
+Fish Escalloped | 16
+Fish in Ramekins | 19
+Fish Souffle | 20

@@ -1,0 +1,39 @@
+PICKLES.
+
+PAGE
+Cucumber Pickles | 109
+Chopped Green Tomatoes | 108
+Pickled Figs | 108
+Pickled Mangoes | 109
+Pickled Onions | 110
+Pickled Pineapple | 108 and 110
+Pineapple Vinegar | 110
+Tomato Catsup | 109
+Tomato Chutney | 109
+Tamarind Chutney | 110
+
+ICES.
+
+Frozen Bananas | 101
+Ice Cream | 101
+Milk Sherbet | 102
+Orange Ice | 101
+Pineapple Sherbet | 101
+Strawberry Ice | 102
+Tapioca Ice | 102
+
+INVALID COOKERY.
+
+Apple Water | 120
+Beef Tea | 118
+Burnt Flour Custard | 118
+Chicken Broth | 118
+Chicken Cream | 121
+Crust Coffee | 120
+Egg Broth | 120
+Flaxseed Lemonade | 120
+Hot Milk and Water | 121
+Koumyss | 119
+Lemonade with Egg | 120
+Raw Beef Tea | 119
+Toast Water | 120
