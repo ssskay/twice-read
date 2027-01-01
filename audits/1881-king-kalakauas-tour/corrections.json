@@ -1,0 +1,86 @@
+{
+ "corrections": [
+  {
+   "page": "s068",
+   "was": "Mouldings,\n\nWindow",
+   "now": "Mouldings,\nWindow",
+   "why": "one column"
+  },
+  {
+   "page": "s068",
+   "was": "Brackets,\n\nBlinds",
+   "now": "Brackets,\nBlinds",
+   "why": "one column"
+  },
+  {
+   "page": "s004",
+   "was": "A SKETCH.\n\nOF\n\nINCIDENTS OF TRAVEL,\n\nWith a Map of the Hawaiian Islands.\n\nPREPARED AND PUBLISHED\n\nBY THE\n\nP. C. ADVERTISER CO.,\n\nNO 23 MERCHANT STREET,\n\nHonolulu, H. I.\n\nOCTOBER 1881.",
+   "now": "A SKETCH.\nOF\nINCIDENTS OF TRAVEL,\n\nWith a Map of the Hawaiian Islands.\n\nPREPARED AND PUBLISHED\nBY THE\nP. C. ADVERTISER CO.,\nNO 23 MERCHANT STREET,\nHonolulu, H. I.\n\nOCTOBER 1881.",
+   "why": "one line per printed line"
+  },
+  {
+   "page": "s048",
+   "was": "Carriage Hardware.",
+   "now": "Carriage Hardware,",
+   "why": "as printed; both referees agree with the auditor"
+  },
+  {
+   "page": "s049",
+   "was": "Feather, Hair",
+   "now": "Feathèr, Hair",
+   "why": "as printed; both referees agree with the auditor"
+  },
+  {
+   "page": "s053",
+   "was": "Dying, Hair Work",
+   "now": "Dying, Hair Wcrk",
+   "why": "as printed; both referees agree with the auditor"
+  },
+  {
+   "page": "s060",
+   "was": "Received and Executed With Dispatch.",
+   "now": "RECEIVED AND EXECUTED WITH DISPATCH.",
+   "why": "large and small capitals are capitals"
+  },
+  {
+   "page": "s060",
+   "was": "HAWAIIAN DIRECTORY",
+   "now": "HAWAIIAN DIRRCTORY",
+   "why": "as printed; both referees agree with the auditor"
+  },
+  {
+   "page": "s075",
+   "was": "His Majesty's subsequent",
+   "now": "His Majesty,s subsequent",
+   "why": "as printed; both referees agree with the auditor"
+  },
+  {
+   "page": "s077",
+   "was": "WM. N. ARMSTRONG, Commissioner of Immigration.\n\nCHARLES H. JUDD, Lord Chamberlain.\n\nGEORGE W. MACFARLANE, Aide de Camp.\n\nHERR",
+   "now": "WM. N. ARMSTRONG, Commissioner of Immigration.\nCHARLES H. JUDD, Lord Chamberlain.\nGEORGE W. MACFARLANE, Aide de Camp.\nHERR",
+   "why": "a list, one line each"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s044",
+   "text": "per cent.,)",
+   "note": "comma or semicolon"
+  },
+  {
+   "page": "s056",
+   "text": "HONOLULU, H, I.",
+   "note": "the mark after H has a short tail"
+  },
+  {
+   "page": "s048",
+   "text": "ASSORTMENT.",
+   "note": "full stop or comma"
+  },
+  {
+   "page": "s064",
+   "text": "DISPATCH.",
+   "note": "full stop or comma"
+  }
+ ]
+}

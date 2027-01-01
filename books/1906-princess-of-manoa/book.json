@@ -1,0 +1,47 @@
+{
+ "title": "The Princess of Manoa: And Other Romantic Tales from the Folk-lore of Old Hawaii",
+ "author": "Emily Foster Day",
+ "year": 1906,
+ "publisher": "Paul Elder and Company, San Francisco and New York",
+ "shelf": "Hawaiʻi",
+ "blurb": "Hawaiian legends retold by an American writer, with pictures by the Hawaiʻi painter D. Howard Hitchcock.",
+ "language": "en",
+ "scan": {
+  "id": "princessofmanoao00dayerich",
+  "url": "https://archive.org/details/princessofmanoao00dayerich",
+  "copy": "University of California"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/001881140"
+ },
+ "made": {
+  "pages": 100,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-6.1-terra",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 95,
+  "spots_settled": 5,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 126,
+  "planted_caught": 125,
+  "proofread_by_a_person": false
+ },
+ "words": 21010,
+ "files": {
+  "book.epub": "44ed962d16e2129d5dc8db0d7e8a0fbf82264809da345e074e13bc660d824aa8",
+  "book.txt": "16d3ed4a6a14850ea6286255469b1e21cf7c52f57d06ef118c6f46ef66600f35"
+ },
+ "license": "CC0-1.0"
+}

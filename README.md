@@ -26,11 +26,16 @@ Pull requests are welcome for the code, the rules and new books, also when an AI
 | Book | Author | Year | Pages |
 |---|---|---|---|
 | [“Alo’ha!” A Hawaiian Salutation](https://twice-read.pages.dev/1880-aloha/) | George Leonard Chaney | 1880 | 311 |
+| [King Kalakaua’s Tour Round the World: A Sketch of Incidents of Travel](https://twice-read.pages.dev/1881-king-kalakauas-tour/) | Pacific Commercial Advertiser Company | 1881 | 74 |
 | [Hawaiian Life: Being Lazy Letters from Low Latitudes](https://twice-read.pages.dev/1894-hawaiian-life/) | Charles Warren Stoddard | 1894 | 287 |
 | [Hawaii, Its People, Their Legends](https://twice-read.pages.dev/1904-hawaii-its-people/) | Emma Metcalf Nakuina | 1904 | 63 |
+| [The Princess of Manoa: And Other Romantic Tales from the Folk-lore of Old Hawaii](https://twice-read.pages.dev/1906-princess-of-manoa/) | Emily Foster Day | 1906 | 100 |
+| [An Island God: A Tale of the First Kamehameha](https://twice-read.pages.dev/1907-an-island-god/) | Gurdon S. Mumford | 1907 | 143 |
 | [Old Time Hawaiians and Their Work](https://twice-read.pages.dev/1912-old-time-hawaiians/) | Mary S. Lawrence | 1912 | 181 |
+| [Hawaii: Scenes and Impressions](https://twice-read.pages.dev/1916-hawaii-scenes-and-impressions/) | Katharine Fullerton Gerould | 1916 | 215 |
 | [Reminiscences of Old Hawaii](https://twice-read.pages.dev/1916-reminiscences-of-old-hawaii/) | Sereno Edwards Bishop | 1916 | 69 |
 | [The Passing of Liliuokalani](https://twice-read.pages.dev/1918-passing-of-liliuokalani/) | William C. Hodges, Jr. | 1918 | 69 |
+| [With Lord Byron at the Sandwich Islands in 1825](https://twice-read.pages.dev/1922-with-lord-byron-at-the-sandwich-islands/) | James Macrae | 1922 | 89 |
 <!-- /SHELF -->
 
 These are books of their time. Some describe Hawaiian people in ways that are wrong or demeaning. Nothing in the text has been changed or removed, and each book's page says more.

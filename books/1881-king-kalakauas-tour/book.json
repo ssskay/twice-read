@@ -1,0 +1,47 @@
+{
+ "title": "King Kalakaua’s Tour Round the World: A Sketch of Incidents of Travel",
+ "author": "Pacific Commercial Advertiser Company",
+ "year": 1881,
+ "publisher": "P. C. Advertiser Co., Honolulu",
+ "shelf": "Hawaiʻi",
+ "blurb": "A Honolulu newspaper’s booklet on King Kalakaua’s trip around the world in 1881, with the shop advertisements printed in it.",
+ "language": "en",
+ "scan": {
+  "id": "cu31924023252855",
+  "url": "https://archive.org/details/cu31924023252855",
+  "copy": "Cornell University"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/001876513"
+ },
+ "made": {
+  "pages": 74,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-6.1-terra",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 37,
+  "spots_settled": 79,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 122,
+  "planted_caught": 120,
+  "proofread_by_a_person": false
+ },
+ "words": 17537,
+ "files": {
+  "book.epub": "8e257f20345657a6e4c74310b516e1925fa7012f8c5a52ebf73ebb9ed34eecc9",
+  "book.txt": "511f3cd5726d8e5f67cea7b28b34b1ee58ff89a8181ab4d6763fa8e45f43abfa"
+ },
+ "license": "CC0-1.0"
+}
