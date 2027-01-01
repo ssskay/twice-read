@@ -4,7 +4,6 @@ HathiTrust lists these as public domain, and no ebook was found in Project Guten
 
 | Book | Author | Year | Scan |
 |---|---|---|---|
-| The Island of Tranquil Delights | Charles Warren Stoddard | 1904 | https://archive.org/details/islandtranquil00stodrich |
 | Hawaii: Scenes and Impressions | Katharine Fullerton Gerould | 1916 | https://archive.org/details/hawaiiscenesimpr00gerou |
 
 To suggest another, open an issue. A book needs:
