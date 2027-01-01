@@ -1,0 +1,47 @@
+{
+ "title": "Aspects of Child Life and Education",
+ "author": "G. Stanley Hall and some of his pupils",
+ "year": 1907,
+ "publisher": "Ginn and Company, Boston",
+ "shelf": "Childhood and play",
+ "blurb": "Nine papers on what children know, daydream about, collect and own, with a long study of dolls. Edited by Theodate L. Smith.",
+ "language": "en",
+ "scan": {
+  "id": "aspectsofcildli00hall",
+  "url": "https://archive.org/details/aspectsofcildli00hall",
+  "copy": "Library of Congress"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/006495884"
+ },
+ "made": {
+  "pages": 335,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-6.1-terra",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 288,
+  "spots_settled": 81,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 168,
+  "planted_caught": 167,
+  "proofread_by_a_person": false
+ },
+ "words": 114106,
+ "files": {
+  "book.epub": "07e0ffdd06957c0820733ad88d65e42230edbe6f8fe0830ed76d005ffa23433f",
+  "book.txt": "92cc8e902c23f3bfe7cfe47e2608a3dcb9c1d62bf6c047fb668dd28b3340908b"
+ },
+ "license": "CC0-1.0"
+}

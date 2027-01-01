@@ -1,0 +1,34 @@
+NAME OF THE OBJECT OF CONCEPT | Per cent. of Ignorance in 150 Girls | Per cent. of Ignorance in 150 Boys | Per cent. of Ignorance in 50 Irish Children | Per cent. of Ignorance in 50 American Children | Per cent. of Ignorance in 64 Kindergarten Children
+Beehive | 81 | 75 | 86 | 70 | 61
+Ant | 59 | 60 | 74 | 38 | 26
+Squirrel | 69 | 50 | 66 | 42 | 43
+Snail | 69 | 73 | 92 | 72 | 62
+Robin | 69 | 44 | 64 | 36 | 29
+Sheep | 67 | 47 | 62 | 40 | 40
+Bee | 46 | 32 | 52 | 32 | 26
+Frog | 53 | 38 | 54 | 35 | 35
+Pig | 45 | 27 | 38 | 26 | 22
+Chicken | 35 | 21 | 32 | 16 | 22
+Worm | 21 | 17 | 26 | 16 | 9
+Butterfly | 14 | 16 | 26 | 8 | 9
+Hen | 15 | 14 | 18 | 2 | 14
+Cow | 18 | 12 | 20 | 6 | 10
+Growing clover | 59 | 68 | 84 | 42 | 29
+Growing corn | 58 | 50 | 60 | 68 | 32
+Growing potatoes | 55 | 54 | 62 | 44 | 34
+Growing buttercup | 50 | 51 | 66 | 40 | 31
+Growing rose | 48 | 48 | 60 | 42 | 33
+Growing dandelion | 44 | 42 | 62 | 34 | 31
+Growing apples | 16 | 16 | 18 | 12 | 5
+Ribs | 88 | 92 | 98 | 82 | 68
+Ankles | 58 | 52 | 62 | 40 | 38
+Waist | 53 | 52 | 64 | 32 | 36
+Hips | 50 | 47 | 72 | 31 | 24
+Knuckles | 27 | 27 | 34 | 12 | 23
+Elbow | 19 | 32 | 36 | 16 | 12
+Right from left hand | 20 | 8 | 14 | 20 | 4
+Wrist | 21 | 34 | 44 | 9 | 19
+Cheek | 10 | 12 | 14 | 14 | 4
+Forehead | 10 | 11 | 12 | 10 | 7
+Throat | 10 | 18 | 14 | 16 | 14
+Knee | 4 | 5 | 2 | 10 | 2

@@ -1,0 +1,29 @@
+| PER CENT. Boys | PER CENT. Girls
+Eiffel Tower | 54 | 23
+River | 100 | 100
+Bridge | 90 | 86
+Meadow | 90 | 62
+Valley | 18 | 8
+Hill | 45 | 15
+Sea | 45 | 23
+Plantation | 63 | 38
+Heath | 90 | 38
+Lake | 18 | 8
+Cornfield | 72 | 31
+Potato field | 90 | 71
+Snow-covered land | 72 | 62
+Windmill | 100 | 70
+Water mill | 36 | 0
+Work in the field | 100 | 47
+Work in the garden | 100 | 86
+Riding in a carriage | 100 | 86
+Riding in the train | 100 | 78
+Correct repetition of sounds | 90 | 72
+Recitation of verses | 30 | 70
+Repetition of singing | 36 | 54
+Singing | 63 | 62
+Sickness | 90 | 94
+
+From the above we see that girls have on an average fewer clear ideas than boys, save concerning religious matters, funerals, and things which concern the feelings and the seasons. Some of the misconceptions of children were remarkable. Some know moving, but not stationary clouds. Very much that passed under the children's eyes every day was not noticed. School work must be built upon a very poor foundation of clear ideas. The fact that children see objects a hundred times without acquiring consciousness of it suggests that we need to converse with children about the commonest things.
+
+G. STANLEY HALL

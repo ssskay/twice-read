@@ -1,0 +1,39 @@
+OBJECT | 660 Boys | 652 Girls | 1312 All | PER CENT. Boys | PER CENT. Girls | PER CENT. All
+Valley | 51 | 59 | 110 | 8 | 9 | 8
+River | 150 | 157 | 307 | 23 | 24 | 23
+Bridge | 282 | 258 | 540 | 43 | 39 | 41
+Water mills | 152 | 151 | 303 | 23 | 23 | 23
+Pond | 434 | 490 | 924 | 66 | 75 | 70
+Meadow | 250 | 218 | 468 | 38 | 33 | 36
+Cornfield | 183 | 111 | 294 | 28 | 17 | 22
+Potato field | 345 | 358 | 703 | 52 | 55 | 54
+Snow landscape | 289 | 262 | 551 | 44 | 40 | 42
+Village | 158 | 175 | 333 | 24 | 27 | 25
+Soldiers' monument | 180 | 136 | 316 | 27 | 21 | 24
+Fountain | 397 | 394 | 791 | 60 | 60 | 60
+Carriage driving | 332 | 362 | 694 | 50 | 55 | 53
+Road | 300 | 346 | 646 | 45 | 53 | 49
+Field works | 250 | 181 | 431 | 38 | 28 | 33
+Garden works | 213 | 211 | 424 | 32 | 32 | 32
+Acute-angled triangle | 62 | 66 | 128 | 9 | 10 | 10
+Square | 101 | 90 | 191 | 15 | 14 | 15
+Cube | 214 | 293 | 507 | 32 | 45 | 39
+Circle | 280 | 284 | 564 | 42 | 43 | 43
+Sphere or globe | 546 | 510 | 1056 | 83 | 78 | 80
+Counting from 1 to 10 | 456 | 405 | 861 | 69 | 62 | 66
+God | 370 | 401 | 771 | 56 | 61 | 59
+Jesus | 68 | 142 | 210 | 10 | 22 | 16
+Bible history | 7 | 14 | 21 | 1 | 2 | 2
+Prayers and songs | 122 | 184 | 306 | 18 | 28 | 23
+Divine service | 192 | 223 | 415 | 29 | 34 | 32
+Baptism | 118 | 228 | 346 | 18 | 35 | 26
+Wedding | 70 | 227 | 297 | 11 | 35 | 23
+Father's name and station | 425 | 370 | 795 | 64 | 57 | 61
+King | 52 | 42 | 94 | 8 | 6 | 7
+Coins | 450 | 398 | 848 | 68 | 61 | 65
+Sickness | 356 | 406 | 762 | 54 | 62 | 58
+Fairy tale | 32 | 39 | 71 | 5 | 6 | 5
+Repetition in speaking | 480 | 426 | 906 | 73 | 65 | 69
+Recitation | 68 | 62 | 130 | 10 | 9 | 10
+Repetition in singing | 226 | 243 | 469 | 34 | 37 | 36
+Singing songs | 102 | 161 | 263 | 15 | 25 | 20

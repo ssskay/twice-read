@@ -1,0 +1,39 @@
+| PER CENT. Boys | PER CENT. Girls
+College | 63 | 30
+Methodist church | 54 | 39
+Hospital | 81 | 95
+Old cemetery | 81 | 86
+New cemetery | 88 | 95
+Gas works | 81 | 55
+Manege | 81 | 55
+Railway station | 100 | 86
+Hotel | 54 | 39
+Fountain | 63 | 46
+Arnebjerg (a grove) | 81 | 100
+The grove (a plantation near town) | 81 | 95
+Moving clouds | 81 | 46
+Rainbow | 90 | 78
+Dew | 30 | 46
+Dawn | 27 | 0
+Evening red | 18 | 8
+Sunrise and sunset | 36 | 8
+Starry heavens | 90 | 85
+Change of the moon | 54 | 23
+Quarters of the globe | 9 | 0
+Watch | 63 | 98
+Days of the week | 63 | 54
+The seasons | 27 | 54
+Birthday | 72 | 54
+Triangle | 45 | 46
+Square | 72 | 93
+Birch | 9 | 8
+Ball | 100 | 100
+Cube | 18 | 16
+Numbers from 1 to 10 | 90 | 85
+God | 63 | 70
+Christ | 27 | 45
+Biblical narratives | 36 | 62
+Prayer and psalms | 36 | 62
+Church service | 27 | 30
+Baptism | 9 | 15
+Funeral | 54 | 77

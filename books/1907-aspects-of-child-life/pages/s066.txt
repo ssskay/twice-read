@@ -1,0 +1,39 @@
+| PER CENT. Boys | PER CENT. Girls
+Hen with her chickens | 81 | 70
+Starling | 64 | 62
+Beehive | 90 | 54
+Stork in his nest | 87 | 85
+Leaping frog | 90 | 77
+Fish in the water | 87 | 77
+Swimming swan | 72 | 77
+Ant | 90 | 70
+Singing lark | 36 | 8
+Creeping snail | 54 | 70
+Butterfly in a flower | 70 | 93
+Hare in the field | 63 | 30
+Blooming cherry | 63 | 48
+Apple tree with apples | 90 | 54
+Beech in the wood | 27 | 34
+Pine in the wood | 63 | 78
+Birch in the wood | 9 | 8
+Hazel in the wood | 9 | 8
+Flower in the field | 90 | 93
+Moss in the wood | 81 | 54
+Mushroom in the wood | 54 | 61
+Gravel pit | 9 | 8
+Turf pit | 63 | 22
+Flint | 54 | 22
+Thunder | 72 | 85
+Hail shower | 81 | 93
+Father's name | 81 | 93
+Residence | 100 | 100
+The king | 18 | 0
+Coin | 100 | 100
+Rope maker | 63 | 45
+Joiner | 95 | 52
+Church, interior and exterior | 54 | 34
+Town hall | 72 | 76
+Market place | 96 | 88
+Frederick VII (a statue in the market place) | 45 | 14
+Leddler Street | 100 | 25
+Public school | 100 | 100

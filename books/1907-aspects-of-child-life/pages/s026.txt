@@ -1,0 +1,22 @@
+QUESTION OR CONCEPT | City Children | Country Children
+Sunrise | 18 | 42
+Sunset | 23 | 58
+Moon and stars | 84 | 82
+Appearance and song of the lark | 20 | 70
+Fish swimming wild | 72 | 83
+Visit to a pond | 51 | 86
+Visit to a brook or river | 71 | 82
+Visit to high hill or mountain | 48 | 74
+Visit to a forest | 63 | 86
+Knows an oak | 18 | 57
+Seen a corn or wheat field | 64 | 92
+Knows how bread comes from grain | 28 | 63
+Seen a shoemaker at work | 79 | 80
+Seen a carpenter at work | 55 | 62
+Seen a mason at work | 86 | 92
+Been in a church | 50 | 49
+Knows aught of the dear God | 51 | 66
+
+Only 43 per cent. of the city children had ever been to any other town or village, only 18 per cent. had seen the castle near by, and knowledge of colors was as follows, beginning with those best known and ending with the least known: black, white, red, green, blue, yellow. The ignorance of city children shows the utility of school excursions. Girls had seen, heard, and experienced less than boys of all the seventeen subjects of inquiry save the "dear God," of whom they knew more than the boys. Little is told of Lange's methods, or whether or how far they led to a modification of the elementary curriculum.
+
+It was with the advantages of many suggestions and not a few warnings from these attempts that the writer undertook, soon after the opening of the Boston schools in September, 1880, to make out a list of questions suitable for obtaining an inventory of the contents of the minds of children of average intelligence on entering the primary schools of that city.
