@@ -1,0 +1,57 @@
+{
+ "corrections": [
+  {
+   "page": "s012",
+   "was": "1824\n\nSept. 8—H.M.S. Blonde of 46 guns, commanded by Captain Lord Byron, then lying at Woolwich, received on board the bodies of the late King and Queen of the Sandwich Islands.\n\n\" 28—The suite of Sandwich Islanders got on board at Spithead, and the ship sailed the same day.\n\nOct. 18—Reached Madeira and stayed there until 23rd Oct.\n\nNov. 27—Reached Rio de Janeiro and left on Dec. 18 for St. Catherines for the purpose of obtaining provisions and water.\n\nDec. 24—Reached St. Catherines and sailed again on Jan. 1,\n\n1825\n\nFeby. 4—Anchored in Valparaiso Bay.\n\n\" 8—Kapihe, \"Admiral of the Sandwich Islands,\" and one of the late King's suite, died today from an attack of apoplexy. He was a skilled player at the Hawaiian game of draughts, called \"konane.\"\n\nMar. 16—Reached Callao.\n\n\" 25—Arrived at Galapagos Islands, and stayed there until April 2.\n\nApril 3—Boki, who had already been baptized at the islands, partook of the Lord's Supper.\n\nMay 1—Liliha and the other Sandwich Islanders on board were baptized by the chaplain of the Blonde. Lord Byron was their sponsor.\n\n\" 3—Land sighted off the coast of Hilo, Island of Hawaii.",
+   "now": "1824\nSept. 8—H.M.S. Blonde of 46 guns, commanded by Captain Lord Byron, then lying at Woolwich, received on board the bodies of the late King and Queen of the Sandwich Islands.\n\" 28—The suite of Sandwich Islanders got on board at Spithead, and the ship sailed the same day.\nOct. 18—Reached Madeira and stayed there until 23rd Oct.\nNov. 27—Reached Rio de Janeiro and left on Dec. 18 for St. Catherines for the purpose of obtaining provisions and water.\nDec. 24—Reached St. Catherines and sailed again on Jan. 1,\n1825\nFeby. 4—Anchored in Valparaiso Bay.\n\" 8—Kapihe, \"Admiral of the Sandwich Islands,\" and one of the late King's suite, died today from an attack of apoplexy. He was a skilled player at the Hawaiian game of draughts, called \"konane.\"\nMar. 16—Reached Callao.\n\" 25—Arrived at Galapagos Islands, and stayed there until April 2.\nApril 3—Boki, who had already been baptized at the islands, partook of the Lord's Supper.\nMay 1—Liliha and the other Sandwich Islanders on board were baptized by the chaplain of the Blonde. Lord Byron was their sponsor.\n\" 3—Land sighted off the coast of Hilo, Island of Hawaii.",
+   "why": "a dated list: one entry per line"
+  },
+  {
+   "page": "s107",
+   "was": "1825\nAug. 1",
+   "now": "1825—Aug. 1",
+   "why": "typed as printed"
+  },
+  {
+   "page": "s107",
+   "was": "1826\nJan. 23",
+   "now": "1826—Jan. 23",
+   "why": "typed as printed"
+  },
+  {
+   "page": "s064",
+   "was": "being convinced that the custom",
+   "now": "being convinced. that the custom",
+   "why": "a full stop is printed after the word; both referees agreed with the auditor"
+  },
+  {
+   "page": "s077",
+   "was": "deep ravines, thickly",
+   "now": "deep ravines,, thickly",
+   "why": "two commas are printed"
+  },
+  {
+   "page": "s097",
+   "was": "Nukuiwi (Strongylodon",
+   "now": "Nukuiwi 'Strongylodon",
+   "why": "printed with an apostrophe where a bracket was meant; both referees agreed with the auditor"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s093",
+   "text": "dwarfed in size",
+   "note": "a dark blob stands after in, lower and heavier than a comma; left out as dirt"
+  },
+  {
+   "page": "s098",
+   "text": "luggage",
+   "note": "the first letter has a bar of ink across its top and can look like a T; typed as an l"
+  },
+  {
+   "page": "s064",
+   "text": "convinced.",
+   "note": "the full stop is greyer than the type around it and could be a spot"
+  }
+ ]
+}

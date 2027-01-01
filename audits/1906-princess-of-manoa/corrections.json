@@ -1,0 +1,15 @@
+{
+ "corrections": [],
+ "low_confidence": [
+  {
+   "page": "s071",
+   "text": "of the ocean,",
+   "note": "a small grey speck above the comma makes it look like a semicolon"
+  },
+  {
+   "page": "s087",
+   "text": "'Twas a maid",
+   "note": "the printer left a thin gap after the T; typed closed up"
+  }
+ ]
+}

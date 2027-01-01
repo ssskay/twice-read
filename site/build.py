@@ -146,7 +146,7 @@ def hero(slug, base, buttons, more=""):
         kind, words = "" if placed else " fill", esc(captions[h["art"]], True)
         pictures += '<img class="ink%s" %s src="%sart/%s.jpg" alt="%s">' % (kind, style, base, h["art"], words)
     if not pictures:
-        pictures = '<img src="%scover.jpg" alt="Cover" style="left:12%%;top:8%%;height:84%%;width:auto">' % base
+        pictures = '<img src="%scover.jpg" alt="Cover" style="left:8%%;top:8%%;height:84%%;width:84%%;object-fit:contain">' % base
     words = "<h1>%s</h1>" % esc(title)
     if subtitle:
         words += '<p class="sub">%s</p>' % esc(subtitle)

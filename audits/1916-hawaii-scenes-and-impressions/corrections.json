@@ -1,0 +1,46 @@
+{
+ "corrections": [
+  {
+   "page": "s006",
+   "was": "Illustrated\n12mo",
+   "now": "Illustrated 12mo",
+   "why": "one entry per line"
+  },
+  {
+   "page": "s006",
+   "was": "STORIES\n12mo",
+   "now": "STORIES 12mo",
+   "why": "one entry per line"
+  },
+  {
+   "page": "s177",
+   "was": "SETTLEMENT\nON MOLOKAI",
+   "now": "SETTLEMENT ON MOLOKAI",
+   "why": "one heading on two printed lines"
+  },
+  {
+   "page": "s006",
+   "was": "$1.50\n\nVAIN",
+   "now": "$1.50\nVAIN",
+   "why": "one list"
+  },
+  {
+   "page": "s006",
+   "was": "$1.35\n\nTHE",
+   "now": "$1.35\nTHE",
+   "why": "one list"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s039",
+   "text": "photograph by R. W.",
+   "note": "the top of the h did not print"
+  },
+  {
+   "page": "s090",
+   "text": "every one else",
+   "note": "the last e is worn and can pass for a c"
+  }
+ ]
+}

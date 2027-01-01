@@ -1,0 +1,47 @@
+{
+ "title": "With Lord Byron at the Sandwich Islands in 1825",
+ "author": "James Macrae",
+ "year": 1922,
+ "publisher": "Honolulu",
+ "shelf": "Hawaiʻi",
+ "blurb": "The 1825 diary of James Macrae, a Scottish plant collector on the ship that brought home the bodies of Kamehameha II and his queen.",
+ "language": "en",
+ "scan": {
+  "id": "withlordbyronats00macrrich",
+  "url": "https://archive.org/details/withlordbyronats00macrrich",
+  "copy": "University of California"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/001261298"
+ },
+ "made": {
+  "pages": 89,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-6.1-terra",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 70,
+  "spots_settled": 23,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 126,
+  "planted_caught": 126,
+  "proofread_by_a_person": false
+ },
+ "words": 31672,
+ "files": {
+  "book.epub": "e62cd4674b1782ff32fe48ec630fdb4a419b0d6728b11ce2a7bc4e74868dd869",
+  "book.txt": "7f2321ed0e8c3c78973600bf83d368608dcaa0dadc7a3c1bc3fed1a70d36cb00"
+ },
+ "license": "CC0-1.0"
+}

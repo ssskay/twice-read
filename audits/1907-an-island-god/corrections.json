@@ -1,0 +1,29 @@
+{
+ "corrections": [
+  {
+   "page": "s005",
+   "was": "LEGAS\nBOSTON",
+   "now": "LEGAS\n\nBOSTON",
+   "why": "separate block"
+  },
+  {
+   "page": "s096",
+   "was": "\"a queer thing's",
+   "now": "\"a queer thing 's",
+   "why": "as printed; both referees agree with the auditor"
+  },
+  {
+   "page": "s103",
+   "was": "neared its end. Gradually",
+   "now": "neared its end.\n\nGradually",
+   "why": "a new paragraph starts there; both referees agree with the auditor"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s139",
+   "text": "open for their",
+   "note": "the o is broken and can pass for a c"
+  }
+ ]
+}

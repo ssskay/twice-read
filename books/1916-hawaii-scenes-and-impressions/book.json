@@ -1,0 +1,47 @@
+{
+ "title": "Hawaii: Scenes and Impressions",
+ "author": "Katharine Fullerton Gerould",
+ "year": 1916,
+ "publisher": "Charles Scribner’s Sons, New York",
+ "shelf": "Hawaiʻi",
+ "blurb": "An American essayist’s visit to Honolulu, the outer islands and Kalaupapa. With photographs.",
+ "language": "en",
+ "scan": {
+  "id": "hawaiiscenesimpr00gerou",
+  "url": "https://archive.org/details/hawaiiscenesimpr00gerou",
+  "copy": "University of California"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/001261288"
+ },
+ "made": {
+  "pages": 215,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-6.1-terra",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 198,
+  "spots_settled": 27,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 128,
+  "planted_caught": 127,
+  "proofread_by_a_person": false
+ },
+ "words": 26810,
+ "files": {
+  "book.epub": "e34c7754b05a201a0678b8991320308c0a84f7581a0af415c915f0da96418e99",
+  "book.txt": "b6d181ea2d43ebc24c1939d03753fcb139ceb9cf34305b4bf0f0793a17b86777"
+ },
+ "license": "CC0-1.0"
+}
