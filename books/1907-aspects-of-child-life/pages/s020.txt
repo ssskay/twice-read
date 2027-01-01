@@ -1,0 +1,60 @@
+Sunset | 4625
+Meadow | 4607
+Alexander Platz | 4366
+Triangle | 4182
+Cornfield | 4062
+Zoölogical Gardens | 4057
+Frederick's Grove | 3887
+Herd of Sheep | 3870
+Pleasure Garden | 3861
+Forest | 3646
+City Hall | 3615
+Morning sky | 3592
+Squirrel | 3579
+Brandenburg Gate | 3467
+Kreuzberg | 3454
+Castle of King | 3423
+Village | 3374
+Tempest (night) | 3347
+Mountain | 3248
+Museum | 3222
+Cuckoo | 3137
+Treptow | 3065
+Sunrise | 3052
+Gensdarmenmarkt | 2909
+Stork | 2887
+Palace of King | 2886
+Mushroom | 2855
+Oak | 2641
+Plow | 2636
+Sleet | 2493
+Moss | 2484
+Hare | 2466
+Stralau | 2453
+Harvest | 2368
+Dew | 2364
+Wilhelm Platz | 2158
+Lake | 2078
+Arsenal | 1957
+Scotch fir | 1828
+Lark | 1796
+Reed | 1702
+Willow | 1667
+Whortleberry | 1640
+Birch | 1318
+Rummelsberg | 1242
+Park for Invalids | 1135
+River | 1122
+Hazel shrub | 907
+Botanical Garden | 527
+
+Thus, e.g., out of 10,000 children, 9026 had the idea of dwellings, while but 527 had any idea of the Botanical Garden. The same returns otherwise presented are as follows:
+
+ | Boys | Girls | Children from Families | Children from Kindergarten | Children from Refuges | Children altogether
+Number two | 7478 | 7380 | 7436 | 8223 | 7113 | 7435
+Number three | 7478 | 7298 | 7418 | 7355 | 7344 | 7399
+Number four | 7279 | 7247 | 7224 | 8258 | 7067 | 7265
+Triangle | 4274 | 4036 | 4078 | 5484 | 4111 | 4182
+Square | 5424 | 5537 | 5230 | 7484 | 5681 | 5474
+Area of circle | 4750 | 5312 | 4818 | 6645 | 5081 | 4991
+Sphere | 7684 | 7544 | 7576 | 8516 | 7483 | 7623

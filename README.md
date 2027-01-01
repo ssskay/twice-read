@@ -20,7 +20,7 @@ It gets a key by itself, compares one typed page with its scan, shows that it lo
 
 Pull requests are welcome for the code, the rules and new books, also when an AI wrote them. [CONTRIBUTING.md](CONTRIBUTING.md) has one page on that.
 
-## The books so far: a Hawaiʻi shelf, and a first Japanese book
+## The books so far: a Hawaiʻi shelf, a first Japanese book, and one on childhood and play
 
 <!-- SHELF: written by site/build.py, do not edit by hand -->
 | Book | Author | Year | Pages |
@@ -32,6 +32,7 @@ Pull requests are welcome for the code, the rules and new books, also when an AI
 | [Hawaii, Its People, Their Legends](https://twice-read.pages.dev/1904-hawaii-its-people/) | Emma Metcalf Nakuina | 1904 | 63 |
 | [The Princess of Manoa: And Other Romantic Tales from the Folk-lore of Old Hawaii](https://twice-read.pages.dev/1906-princess-of-manoa/) | Emily Foster Day | 1906 | 100 |
 | [An Island God: A Tale of the First Kamehameha](https://twice-read.pages.dev/1907-an-island-god/) | Gurdon S. Mumford | 1907 | 143 |
+| [Aspects of Child Life and Education](https://twice-read.pages.dev/1907-aspects-of-child-life/) | G. Stanley Hall and some of his pupils | 1907 | 335 |
 | [Old Time Hawaiians and Their Work](https://twice-read.pages.dev/1912-old-time-hawaiians/) | Mary S. Lawrence | 1912 | 181 |
 | [Hawaii: Scenes and Impressions](https://twice-read.pages.dev/1916-hawaii-scenes-and-impressions/) | Katharine Fullerton Gerould | 1916 | 215 |
 | [Reminiscences of Old Hawaii](https://twice-read.pages.dev/1916-reminiscences-of-old-hawaii/) | Sereno Edwards Bishop | 1916 | 69 |

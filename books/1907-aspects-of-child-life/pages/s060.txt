@@ -1,0 +1,39 @@
+OBJECT | 660 Boys | 652 Girls | 1312 All | PER CENT. Boys | PER CENT. Girls | PER CENT. All
+Quarry | 121 | 105 | 226 | 18 | 16 | 17
+Mine | 41 | 33 | 74 | 6 | 5 | 6
+Tempest | 363 | 424 | 787 | 55 | 65 | 59
+Fog | 186 | 246 | 432 | 28 | 38 | 33
+Clouds | 266 | 293 | 559 | 40 | 45 | 42
+Hailstones | 307 | 315 | 622 | 46 | 48 | 47
+Rainbow | 226 | 264 | 490 | 34 | 40 | 37
+Evening sky | 119 | 166 | 285 | 18 | 25 | 22
+Sunset | 82 | 77 | 159 | 12 | 12 | 12
+Phases of moon | 148 | 223 | 371 | 22 | 34 | 28
+Starry sky | 349 | 466 | 815 | 53 | 71 | 62
+Clock (time) | 27 | 18 | 45 | 4 | 3 | 3
+Days of week | 54 | 92 | 146 | 8 | 14 | 11
+Seasons | 37 | 64 | 101 | 6 | 10 | 8
+Constellations | 4 | 1 | 5 | 1 | 0 | 1
+Dwelling | 543 | 503 | 1046 | 82 | 77 | 80
+Zürcher Square | 346 | 328 | 674 | 52 | 50 | 51
+Chief market | 471 | 452 | 923 | 71 | 69 | 70
+Buchholzer Street | 278 | 281 | 559 | 42 | 43 | 43
+Real gymnasium | 133 | 164 | 297 | 20 | 25 | 23
+Berg church | 210 | 220 | 430 | 32 | 34 | 33
+Catholic church | 231 | 237 | 468 | 35 | 36 | 36
+Town hall | 430 | 403 | 833 | 65 | 62 | 63
+Post office | 297 | 344 | 641 | 45 | 53 | 49
+Railroad station | 418 | 433 | 851 | 63 | 66 | 65
+Bahls restaurant | 167 | 189 | 356 | 25 | 29 | 27
+Nursery tree | 163 | 180 | 343 | 25 | 27 | 26
+Markus-Röhling (an old mine) | 193 | 267 | 460 | 29 | 41 | 35
+Promenade | 228 | 292 | 520 | 35 | 45 | 40
+Grove | 172 | 253 | 425 | 26 | 39 | 32
+Churchyard | 394 | 469 | 863 | 60 | 72 | 66
+Pöhlberg | 217 | 244 | 461 | 33 | 37 | 35
+Galgenberg | 89 | 89 | 178 | 13 | 13 | 13
+Schreckenberg | 117 | 112 | 229 | 18 | 17 | 17
+Buchheltz | 282 | 329 | 611 | 43 | 50 | 47
+Frohnau | 164 | 226 | 390 | 25 | 35 | 30
+Wiesenbad | 121 | 159 | 280 | 18 | 24 | 21
+Geyersdorf | 139 | 200 | 339 | 21 | 31 | 26

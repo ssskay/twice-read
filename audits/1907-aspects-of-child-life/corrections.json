@@ -1,0 +1,124 @@
+{
+ "corrections": [
+  {
+   "page": "s319",
+   "was": "arrow-heads",
+   "now": "arrowheads",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s232",
+   "was": "breast-pins",
+   "now": "breastpins",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s238",
+   "was": "clothes-pins",
+   "now": "clothespins",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s326",
+   "was": "home-made",
+   "now": "homemade",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s233",
+   "was": "jack-stones",
+   "now": "jackstones",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s329",
+   "was": "pot-hooks",
+   "now": "pothooks",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s018",
+   "was": "school-house",
+   "now": "schoolhouse",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s291",
+   "was": "scrap-books",
+   "now": "scrapbooks",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s186",
+   "was": "soap-suds",
+   "now": "soapsuds",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s318",
+   "was": "wood-work",
+   "now": "woodwork",
+   "why": "rule 4: broken at the line end; printed as one word elsewhere in the book"
+  },
+  {
+   "page": "s116",
+   "was": "Bell's 1 studies",
+   "now": "Bell's1 studies",
+   "why": "the raised note mark touches the word, as on the other pages"
+  },
+  {
+   "page": "s226",
+   "was": "TABLE IV\n\n_List",
+   "now": "TABLE IV\n_List",
+   "why": "number and title of a table on two lines, as on the other tables; the auditor and both referees"
+  },
+  {
+   "page": "s226",
+   "was": "Brass | 1 |\n\n | Boys | Girls",
+   "now": "Brass | 1 |\n | Boys | Girls",
+   "why": "no empty line between the two halves of the list; the auditor and both referees on two of these pages, done alike on all five"
+  },
+  {
+   "page": "s227",
+   "was": "Feathers | 6 | 8\n\n| Boys | Girls",
+   "now": "Feathers | 6 | 8\n| Boys | Girls",
+   "why": "no empty line between the two halves of the list; the auditor and both referees on two of these pages, done alike on all five"
+  },
+  {
+   "page": "s228",
+   "was": "Nickels | 1 |\n\n | Boys | Girls",
+   "now": "Nickels | 1 |\n | Boys | Girls",
+   "why": "no empty line between the two halves of the list; the auditor and both referees on two of these pages, done alike on all five"
+  },
+  {
+   "page": "s229",
+   "was": "Skins (rattlesnake) | 1 |\n\n| Boys | Girls",
+   "now": "Skins (rattlesnake) | 1 |\n| Boys | Girls",
+   "why": "no empty line between the two halves of the list; the auditor and both referees on two of these pages, done alike on all five"
+  },
+  {
+   "page": "s230",
+   "was": "Water colors | | 2\n\n | Boys | Girls",
+   "now": "Water colors | | 2\n | Boys | Girls",
+   "why": "no empty line between the two halves of the list; the auditor and both referees on two of these pages, done alike on all five"
+  },
+  {
+   "page": "s241",
+   "was": "CHART I\n\n_Methods",
+   "now": "CHART I\n_Methods",
+   "why": "number and title on two lines; the auditor and both referees"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s090",
+   "text": "castle building",
+   "note": "set so close that it could be one word"
+  },
+  {
+   "page": "s063",
+   "text": "36.7: 30. 7",
+   "note": "printed with a gap after the full stop; 30.7 is meant"
+  }
+ ]
+}
