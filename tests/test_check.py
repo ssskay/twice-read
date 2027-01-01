@@ -9,6 +9,7 @@ import tempfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOK = "1918-passing-of-liliuokalani"
+JAPANESE = "1921-okashimi"
 skip = shutil.ignore_patterns(".git", "dist", ".wrangler", "work", "images", "art", "*.epub", "*.jpg", "__pycache__")
 results = []
 
@@ -57,6 +58,9 @@ with tempfile.TemporaryDirectory() as temporary:
     facts, audits = "books/%s/book.json" % BOOK, "audits/%s/corrections.json" % BOOK
     case("the library as it is", None, copy)
     case("a book that is not public domain", "rights must be", copy, facts, swap('"code": "pd"', '"code": "ic"'))
+    japan = "books/%s/book.json" % JAPANESE
+    case("a Japanese book without the library's mark", "rights must be code pdm", copy, japan, swap('"code": "pdm"', '"code": "pd"'))
+    case("a Japanese author who died too late", "died by 1967", copy, japan, swap('"author_died": 1948', '"author_died": 1968'))
     case("both readers from one company", "two companies", copy, facts, swap('"OpenAI"', '"Anthropic"'))
     case("a proofreader that was also a reader", "also a reader", copy, facts, swap('"gpt-6.2-sol"', '"gpt-5.6-sol"'))
     case("too few planted mistakes caught", "under 90%", copy, facts, swap('"planted_caught": 112', '"planted_caught": 90'))

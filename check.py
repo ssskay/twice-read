@@ -57,9 +57,14 @@ def check_facts(slug, book, folder):
         need(book[field], field + " is empty")
     need(slug.startswith(str(book["year"])), "the year is not the one in the folder name")
     rights = book["rights"]
-    need(rights["code"] == "pd" and rights["source"].startswith("https://catalog.hathitrust.org/Record/"), "rights must be code pd with its HathiTrust record")
-    need(not scan.lower().endswith("goog"), "scans made by Google are not used")
-    need(book["scan"]["url"] == "https://archive.org/details/" + scan, "the scan's link and id do not match")
+    if book["scan"].get("from") == "ndl":  # the National Diet Library of Japan: the library itself marks the scan as out of copyright
+        need(rights["code"] == "pdm" and rights["source"] == "https://dl.ndl.go.jp/pid/" + scan, "rights must be code pdm with the National Diet Library's record")
+        need(rights["author_died"] <= 1967 and book["year"] <= 1930, "the author must have died by 1967 and the book be from 1930 or earlier")
+        need(scan.isdigit() and book["scan"]["url"] == "https://dl.ndl.go.jp/pid/" + scan, "the scan's link and id do not match")
+    else:
+        need(rights["code"] == "pd" and rights["source"].startswith("https://catalog.hathitrust.org/Record/"), "rights must be code pd with its HathiTrust record")
+        need(not scan.lower().endswith("goog"), "scans made by Google are not used")
+        need(book["scan"]["url"] == "https://archive.org/details/" + scan, "the scan's link and id do not match")
     need(len({company for _, company in made["readers"]}) >= 2, "needs two readers from two companies")
     need(made["auditor"][0] not in [model for model, _ in made["readers"]], "the proofreader was also a reader")
     need(made["planted_mistakes"] >= made["planted_caught"] >= 0.9 * made["planted_mistakes"] > 0, "the proofreader caught under 90% of the planted mistakes")
@@ -71,6 +76,10 @@ def check_facts(slug, book, folder):
         need(sha(ebook) == book["files"]["book.epub"], "book.epub is not the file that was recorded")
         with zipfile.ZipFile(ebook) as z:
             need(z.testzip() is None and z.read("mimetype") == b"application/epub+zip", "book.epub is damaged")
+    for name in book["files"]:  # a second edition of the ebook, like book-sideways.epub
+        other = os.path.join(folder, name)
+        if name not in ("book.txt", "book.epub") and os.path.isfile(other):
+            need(sha(other) == book["files"][name], name + " is not the file that was recorded")
 
 
 def check_pages(slug, book, folder):

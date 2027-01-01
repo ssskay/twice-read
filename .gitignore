@@ -1,5 +1,6 @@
 # On the website, not here: python3 site/get_pictures.py
 books/*/book.epub
+books/*/book-*.epub
 books/*/cover.jpg
 books/*/art/
 books/*/web/*

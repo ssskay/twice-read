@@ -3,7 +3,10 @@
   const body = document.body, book = body.dataset.book, scan = body.dataset.scan, first = +body.dataset.first, last = +body.dataset.last;
   const $ = (tag, attrs = {}, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(attrs)) k in e ? (e[k] = v) : e.setAttribute(k, v); e.append(...kids); return e; };
   const num = (s) => +s.slice(1), name = (n) => "s" + String(n).padStart(3, "0");
-  const photo = (n, big) => `https://archive.org/download/${scan}/page/leaf${n}${big ? "" : "_w900"}.jpg`;
+  const ndl = body.dataset.from === "ndl", library = ndl ? "National Diet Library" : "Internet Archive";
+  const photo = (n, big) => ndl
+    ? `https://dl.ndl.go.jp/api/iiif/${scan}/R${String(n).padStart(7, "0")}/full/${big ? "full" : "1600,"}/0/default.jpg`
+    : `https://archive.org/download/${scan}/page/leaf${n}${big ? "" : "_w900"}.jpg`;
   const marks = [...document.querySelectorAll(".pm")].map((e) => ({ e, n: num(e.id) }));
   const wide = matchMedia("(min-width:1000px)");
   let shown = 0, picked = null, scrolled = null;
@@ -15,7 +18,7 @@
   const panel = $("aside", { className: "s scanview", hidden: true, "aria-label": "Scan of the page" },
     $("div", { className: "tools" }, label, back, next, full, button("Report a mistake", () => report("", name(shown))), button("Close", close, "main")), $("div", { className: "sheet" }, wait, img));
   img.onload = () => { wait.hidden = true; img.hidden = false; for (const n of [shown + 1, shown - 1]) if (n >= first && n <= last) new Image().src = photo(n); };
-  img.onerror = () => { wait.textContent = "The scan did not load. The Internet Archive may be busy."; };
+  img.onerror = () => { wait.textContent = `The scan did not load. The ${library} may be busy.`; };
   function show(n) {
     n = Math.min(last, Math.max(first, n)); if (n === shown) return;
     shown = n; label.textContent = "Scan page " + n; img.hidden = true; wait.hidden = false; wait.textContent = "Loading the scan"; img.src = photo(n); img.alt = "Photograph of scan page " + n; full.href = photo(n, true);
@@ -34,11 +37,13 @@
   let tick = 0; addEventListener("scroll", () => { if (!tick) tick = requestAnimationFrame(() => { tick = 0; if (!panel.hidden && wide.matches) { const m = here(); if (m && m !== scrolled) { scrolled = m; show(m.n); } } }); }, { passive: true });
 
   // ---- reporting a mistake
+  // the selected words without the small reading kana, which would be mixed into the sentence
+  const words = (s) => { if (!s.rangeCount || !document.querySelector("rt")) return s.toString(); const d = s.getRangeAt(0).cloneContents(); d.querySelectorAll("rt, .pm").forEach((e) => e.remove()); return d.textContent; };
   const float = button("Report a mistake", () => picked && report(picked.was, picked.page), "float"); float.hidden = true;
   float.onpointerdown = (e) => e.preventDefault();
   document.addEventListener("selectionchange", () => {
-    if (box.open) return; const s = getSelection(), t = s.toString().replace(/\s+/g, " ").trim(), n = s.rangeCount && s.getRangeAt(0).startContainer, el = n && (n.nodeType === 1 ? n : n.parentElement);
-    if (t.length < 2 || !el || !el.closest("body.read>section, body.read>div:not(.s)") || el.closest("#about")) { float.hidden = true; return; }
+    if (box.open) return; const s = getSelection(), t = words(s).replace(/\s+/g, " ").trim(), n = s.rangeCount && s.getRangeAt(0).startContainer, el = n && (n.nodeType === 1 ? n : n.parentElement);
+    if (t.length < 2 || !el || !el.closest("body.read>section, body.read>div:not(.s)") || el.closest("#about, #about-ja")) { float.hidden = true; return; }
     const r = s.getRangeAt(0); let page = ""; for (const m of marks) { if (r.comparePoint(m.e, 0) >= 0) break; page = name(m.n); }
     picked = { was: t.slice(0, 1500), page }; float.hidden = false;
   });

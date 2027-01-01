@@ -8,7 +8,7 @@ HathiTrust lists these as public domain, and no ebook was found in Project Guten
 
 To suggest another, open an issue. A book needs:
 
-- a HathiTrust record that lists that edition as public domain
-- a scan at the Internet Archive that Google did not make
+- a HathiTrust record that lists that edition as public domain, and a scan at the Internet Archive that Google did not make
+- or, for a Japanese book, a scan that the National Diet Library of Japan marks as out of copyright
 - no proper ebook yet
-- English text, for now
+- English or Japanese text, for now

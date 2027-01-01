@@ -70,6 +70,8 @@ def mark(h, folder):
         p = P[k]
         while h[p - 1].isalnum() or h[p - 1] in "“‘\"'’;&(":
             p -= 1  # never inside a word
+        if h[:p].endswith("<ruby>"):
+            p -= 6  # a mark goes before the reading kana's tag, not inside it
         h = h[:p] + '<span class="pm" id="%s"></span>' % n + h[p:]
     return h, [n for n, _ in at], miss
 
