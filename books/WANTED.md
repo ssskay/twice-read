@@ -4,7 +4,7 @@ HathiTrust lists these as public domain, and no ebook was found in Project Guten
 
 | Book | Author | Year | Scan |
 |---|---|---|---|
-| Hawaiian Cook Book, sixth edition | Woman’s Society of Central Union Church, Honolulu | 1920 | https://archive.org/details/hawaiiancookbook00hono |
+| Aspects of Child Life and Education (being read now) | G. Stanley Hall and some of his pupils | 1907 | https://archive.org/details/aspectsofcildli00hall |
 
 To suggest another, open an issue. A book needs:
 

@@ -1,0 +1,39 @@
+{
+ "corrections": [
+  {
+   "page": "s009",
+   "was": "SOCIETY.\n",
+   "now": "SOCIETY\n",
+   "why": "the full stop is in pencil; both readers had typed it"
+  },
+  {
+   "page": "s009",
+   "was": "CHURCH.\n",
+   "now": "CHURCH\n",
+   "why": "the full stop is in pencil; both readers had typed it"
+  },
+  {
+   "page": "s073",
+   "was": "then put the covers",
+   "now": "then put. the covers",
+   "why": "a printed full stop, the printer's own slip; both referees"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s074",
+   "text": "mixed, an even",
+   "note": "comma or semicolon: a small pale dot above the comma"
+  },
+  {
+   "page": "s065",
+   "text": "and bake one hour",
+   "note": "the a has a dark mark over it that could be an accent, as in \"with à weight\""
+  },
+  {
+   "page": "s140",
+   "text": "Pop-overs",
+   "note": "a reddish speck over the e, not an accent"
+  }
+ ]
+}

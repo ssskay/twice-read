@@ -1,0 +1,39 @@
+INDEX
+
+SOUPS.
+
+PAGE
+Clear Soup | 4
+Cream of Onion | 5
+Cream of Celery | 6
+Clam Chowder | 33
+Fish Chowder | 12
+Fish Chowder | 34
+Fresh Corn | 4
+Green Pea | 6
+Mulligatawny | 5
+New England Fish Chowder | 13
+Potato Soup | 8
+Sago Soup | 5
+Stock Soup | 3
+Tomato Soup | 4
+Tomato Bisque | 4
+Vegetable Soup | 6
+White Swiss Soup | 5
+
+FISH.
+
+Aku | 24
+Aku (Portuguese style) | 21
+Akule | 21
+Aawa | 21
+Crabs | 30
+Crab Cocktail | 30
+Curried Fish | 30
+Deviled Crab | 30
+Fish Roe (creamed) | 24
+Fish with Cocoanut | 22
+Fish Jelly | 17
+Fish Croquettes | 15
+Fish a la Creme | 15
+Fish Table | 9

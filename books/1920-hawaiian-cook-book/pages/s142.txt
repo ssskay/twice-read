@@ -1,0 +1,43 @@
+ICINGS.
+
+PAGE
+Boiled Frosting | 82
+Boiled Frosting Without Egg | 82
+Chocolate Icing | 81
+Common Frosting | 81
+Kisses | 82
+
+PASTRY.
+
+Apple Pie | 84
+Banana Pie | 83
+Custard Pie (Mango) | 84
+Lemon Butter | 85
+Lemon Cheese | 85
+Lemon Tarts | 85
+Mincemeat for Pies | 82
+Papaia Tart | 84
+Pie Crust | 83
+Pot Pie | 83
+Sour Orange Pie | 84
+Squash Pie | 85
+Sliced Papaia Pie | 83
+Vinegar Pie | 84
+
+PUDDINGS.
+
+Ambrosia | 86
+Aunt Mary's Papaia Pudding | 87
+Banana Pudding | 89
+Banana Brown Betty | 55
+Banana Dumplings | 55
+Banana Custard | 55
+Baked Mulberry Pudding | 94
+Boston Lemon Pudding | 91
+Birds-nest Pudding | 87
+Cracker Pudding | 94
+Chocolate Pudding | 92
+Cold Pudding | 92
+Cream Tapioca Pudding | 92
+Custard Souffle Pudding | 94
+Cottage Pudding | 90

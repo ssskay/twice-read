@@ -1,0 +1,47 @@
+{
+ "title": "Hawaiian Cook Book",
+ "author": "Womans’ Society of Central Union Church",
+ "year": 1920,
+ "publisher": "Honolulu Star-Bulletin, Honolulu",
+ "shelf": "Hawaiʻi",
+ "blurb": "A church cookbook from Honolulu, sixth edition: everyday dishes of 1920 beside Hawaiian fish, poi, taro, coconut and guava recipes.",
+ "language": "en",
+ "scan": {
+  "id": "hawaiiancookbook00hono",
+  "url": "https://archive.org/details/hawaiiancookbook00hono",
+  "copy": "Library of Congress"
+ },
+ "rights": {
+  "code": "pd",
+  "source": "https://catalog.hathitrust.org/Record/009605277"
+ },
+ "made": {
+  "pages": 134,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-6.1-terra",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 115,
+  "spots_settled": 37,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 150,
+  "planted_caught": 146,
+  "proofread_by_a_person": false
+ },
+ "words": 36999,
+ "files": {
+  "book.epub": "db52b7a0b5486b6e7539ef3612bbdab52cd61fcb496db34a2d19102b21ceadc0",
+  "book.txt": "7411d216f0124b33dd462bf82337f573740b5e0158d63356519923713087d87b"
+ },
+ "license": "CC0-1.0"
+}

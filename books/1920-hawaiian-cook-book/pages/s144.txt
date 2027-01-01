@@ -1,0 +1,45 @@
+PAGE
+
+Strawberry Shortcake | 99
+Strawberry Shortcake Sweet | 100
+Tapioca Cream | 99
+
+SAUCES.
+
+A good Curry Sauce | 46
+Banana Sauce | 56
+Cocoanut Sauce | 22
+Cold Sauce | 86
+Foam Sauce | 95
+Fish Sauce | 24
+Hard Sauce | 95
+Hollandaise Sauce | 27
+Milk Pudding Sauce | 95
+Mayonnaise Sauce | 27
+Pudding Sauce | 86 and 95
+Sauce for Boiled Fish | 27
+Sauce for Batter Pudding | 95
+White Sauce | 22
+
+PRESERVES.
+
+Apple Meringo | 107
+Chinese Orange Marmalade | 105
+Cranberry Sauce | 103
+Eugenia Jelly | 104
+Green Mango Sauce | 105
+Grape Sauce | 105
+Green Grape and Mulberry Jam | 103
+Guava Marmalade | 103 and 105
+Guava Jelly | 105 and 106
+Isabella Grape Marmalade | 108
+Mandarin Orange Preserve | 103
+Mangosteen and Papaia Jam | 104
+Mango Jelly | 106
+Orange Marmalade | 104 and 107
+Pineapple Preserve | 107
+Pineapple Jam | 103
+Preserved Figs | 102
+Preserved Citron | 106
+Roselle Marmalade | 108
+Strawberry Jam | 104

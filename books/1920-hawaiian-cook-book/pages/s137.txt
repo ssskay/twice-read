@@ -1,0 +1,43 @@
+PAGE
+
+Fish Scalloped | 20
+Fish Balls | 25
+Fish on Toast | 25
+Fish Scalloped | 26
+Fish Pudding | 35
+Fish Moultee | 35
+Fish Cakes (baked) | 13
+Fish Cakes | 14
+Fish Hash | 18
+Fish Pie | 18
+Fish Pudding | 18
+Fish, Rechauffe of | 19
+Kedegeree | 18
+Salt Salmon | 36
+Salmon Rissoles | 36
+Salmon Pudding | 19
+Squid with Cocoanut | 34
+
+MEATS.
+
+Beefsteak Rolls | 39
+Beefsteak Pie | 38
+Beefsteak Pie (Ruth Pinch's) | 38
+Braised Leg of Mutton | 40
+Calf's Head (to cook) | 40
+Cocoanut Juice for Gravies | 37
+Hamburg Cakes | 39
+Mock Duck | 37
+Spanish Friceo | 39
+Veal Loaf | 40
+
+COLD MEAT COOKERY.
+
+Baked Ham | 42
+Beef and Potato Pie | 43
+Calf's Head Cheese | 41
+Cold Roast Beef Stew | 42
+Ham Croquettes | 41
+Ham Croquettes | 43
+Ham on Toast | 43
+Ham Toast | 41
