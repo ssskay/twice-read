@@ -70,7 +70,10 @@ def rows(real):
         folder = os.path.join(ROOT, "books", slug)
         if not os.path.isfile(os.path.join(folder, "book.json")):
             continue
-        book, places, notes = load(folder + "/book.json"), load(folder + "/scan.json"), settled(slug)
+        book = load(folder + "/book.json")
+        if book["language"] != "en":
+            continue  # the planted mistakes and the questions about printed lines are made for English
+        places, notes = load(folder + "/scan.json"), settled(slug)
         title = "%s, by %s (%d)" % (book["title"], book["author"], book["year"])
         for name in sorted(os.listdir(folder + "/pages")):
             page = name[:-4]

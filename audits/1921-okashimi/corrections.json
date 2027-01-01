@@ -1,0 +1,77 @@
+{
+ "corrections": [
+  {
+   "page": "s018",
+   "was": "ませんせか",
+   "now": "ませんか",
+   "why": "found by the proofreader, looked at again on the scan"
+  },
+  {
+   "page": "s047",
+   "was": "《とりだ》",
+   "now": "《とだ》",
+   "why": "found by the proofreader, looked at again on the scan"
+  },
+  {
+   "page": "s053",
+   "was": "しけ｜男《を》",
+   "now": "しげ｜男《を》",
+   "why": "found by the proofreader, looked at again on the scan"
+  },
+  {
+   "page": "s060",
+   "was": "手鈷",
+   "now": "手鮕",
+   "why": "found by the proofreader, looked at again on the scan"
+  },
+  {
+   "page": "s066",
+   "was": "《のら》",
+   "now": "《めら》",
+   "why": "found by the proofreader, looked at again on the scan"
+  },
+  {
+   "page": "s069",
+   "was": "｜凉《すゞ》しい",
+   "now": "｜凉《すゞし》い",
+   "why": "found by the proofreader, looked at again on the scan"
+  }
+ ],
+ "low_confidence": [
+  {
+   "page": "s053",
+   "text": "しげ",
+   "note": "worn: げ or け"
+  },
+  {
+   "page": "s060",
+   "text": "鮕",
+   "note": "the left part of the character is unclear: 鮕 or 鈷"
+  },
+  {
+   "page": "s063",
+   "text": "《まゝ》",
+   "note": "the reading kana are worn"
+  },
+  {
+   "page": "s066",
+   "text": "《めら》",
+   "note": "the first reading kana is worn: め or の"
+  },
+  {
+   "page": "s066",
+   "text": "《ひし》",
+   "note": "the first reading kana is damaged and looks like つ"
+  },
+  {
+   "page": "s068",
+   "text": "《はし》",
+   "note": "the first reading kana is worn away"
+  },
+  {
+   "page": "s065",
+   "text": "《ゑび》",
+   "note": "the kana stand on two printed lines and are small"
+  }
+ ]
+}

@@ -88,6 +88,15 @@ def contact():
 
 
 CONTACT, CONTACT_LINK = contact()
+LANGUAGES = {"ja": "Japanese"}  # what the site calls a book's language when it is not English
+SCAN = {  # where a page's picture is, for people who read books.json
+    "ia": "https://archive.org/download/{scan}/page/leaf{number of the page}.jpg",
+    "ndl": "https://dl.ndl.go.jp/api/iiif/{scan}/R{number of the page, seven digits}/full/full/0/default.jpg",
+}
+
+
+def language(b):
+    return LANGUAGES.get(b["language"], "")
 
 
 # ---- parts that several pages use
@@ -183,7 +192,8 @@ def build_home():
         b = BOOK[s]
         cards += '<a class="tile paper" style="background-color:%s" href="%s/index.html">' % (LOOK[s]["paper"], s)
         cards += '<img src="%s/cover.jpg" alt="" loading="lazy">' % s
-        cards += "<div><h3>%s</h3><p>%s, %d</p></div></a>" % (esc(b["title"].split(": ")[0]), esc(b["author"]), b["year"])
+        also = ". In %s" % language(b) if language(b) else ""
+        cards += "<div><h3>%s</h3><p>%s, %d%s</p></div></a>" % (esc(b["title"].split(": ")[0]), esc(b["author"]), b["year"], also)
     wall = ""
     for w in FRONT["wall"]:
         caption = next(a["caption"] for a in LOOK[w["book"]]["art"] if a["to"] == w["art"])
@@ -196,7 +206,7 @@ def build_home():
 
 
 HOW = [
-    ("Pick a book", "HathiTrust, a library group that records the copyright status of scanned books, must list it as public domain."),
+    ("Pick a book", "HathiTrust, a library group that records the copyright status of scanned books, must list it as public domain. For a Japanese book, the National Diet Library of Japan must mark it as out of copyright."),
     ("Read it twice", "Two AI models from different companies each type every page from its picture. Neither sees the other’s text."),
     (
         "Settle the differences",
@@ -269,13 +279,17 @@ def build_book(slug):
         assert h.count(part) == 1, "%s: web/index.html must hold %s once" % (slug, part)
 
     buttons = '<a class="main" href="#read">Read</a><a href="%s.epub" download>EPUB, %s</a>' % (slug, size(os.path.join(folder, "book.epub")))
+    for name in sorted(b["files"]):
+        if name.startswith("book-"):  # a second edition of the ebook
+            copy(os.path.join(folder, name), "%s/%s%s" % (slug, slug, name[4:]))
+            buttons += '<a href="%s%s" download>%s</a>' % (slug, name[4:], esc(b["editions"][name]))
     buttons += '<a href="%s.txt" download>Text</a><button type="button" data-compare hidden>Compare with scan</button>' % slug
     more = '<p class="say">%s</p><p class="say">AI typed this from <a href="%s">a library scan</a>. ' % (esc(b["blurb"]), b["scan"]["url"])
     more += 'No person has proofread it. <a href="#about">How it was made</a></p>'
     more += '<p class="say" data-tip hidden>See a mistake? Select the words to report it.</p>'
     first, last = int(text_pages[0][1:-4]), int(text_pages[-1][1:-4])
     top = '<body class="read" style="--paper:%s" data-book="%s" data-scan="%s"' % (LOOK[slug]["paper"], slug, b["scan"]["id"])
-    top += ' data-first="%d" data-last="%d" data-contact="%s">' % (first, last, CONTACT) + bar("../") + hero(slug, "", buttons, more)
+    top += ' data-from="%s" data-first="%d" data-last="%d" data-contact="%s">' % (b["scan"].get("from", "ia"), first, last, CONTACT) + bar("../") + hero(slug, "", buttons, more)
 
     title = "%s, by %s (%d)" % (b["title"], b["author"], b["year"])
     head = '<meta name="description" content="%s">' % esc(b["blurb"], True)
@@ -321,15 +335,18 @@ def build_for_machines():
                 "author": b["author"],
                 "year": b["year"],
                 "url": HOME + s + "/",
+                "language": b["language"],
                 "scan": b["scan"]["id"],
+                "scan_from": b["scan"].get("from", "ia"),
                 "rights": b["rights"]["source"],
                 "readers": b["made"]["readers"],
                 "pages": names,
             }
         )
         shelf += "- [%s, by %s (%d)](%s%s/): %s " % (b["title"], b["author"], b["year"], HOME, s, b["blurb"])
+        shelf += "In %s. " % language(b) if language(b) else ""
         shelf += "[Plain text](%s%s/%s.txt)\n" % (HOME, s, s)
-    how = "text: {address}{book}/pages/{page}.txt   scan: https://archive.org/download/{scan}/page/leaf{number of the page}.jpg"
+    how = "text: {address}{book}/pages/{page}.txt   scan: %s   when scan_from is ndl: %s" % (SCAN["ia"], SCAN["ndl"])
     data = {"name": NAME, "about": LIBRARY["line"], "license": "CC0-1.0", "how_to_read": how, "books": books}
     write("books.json", json.dumps(data, ensure_ascii=False, indent=1) + "\n")
     write("llms.txt", fill("llms.txt", name=NAME, line=LIBRARY["line"], shelf=shelf, address=HOME, repo=LIBRARY["repo"]) + "\n")

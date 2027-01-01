@@ -1,0 +1,53 @@
+{
+ "title": "Okashimi: 可笑味, a storybook of jokes and drawings",
+ "author": "Okamoto Ippei",
+ "year": 1921,
+ "publisher": "Isobe Kōyōdō, Tokyo",
+ "shelf": "Japan",
+ "blurb": "Short comic pieces by an early manga artist, each with a drawing: temple boys, packed streetcars and a first dive in a diving suit. In Japanese, with the small reading kana of 1921.",
+ "language": "ja",
+ "scan": {
+  "id": "968255",
+  "url": "https://dl.ndl.go.jp/pid/968255",
+  "copy": "National Diet Library of Japan",
+  "from": "ndl"
+ },
+ "rights": {
+  "code": "pdm",
+  "source": "https://dl.ndl.go.jp/pid/968255",
+  "author_died": 1948
+ },
+ "made": {
+  "pages": 64,
+  "pages_without_text": [],
+  "readers": [
+   [
+    "claude-sonnet-5-6",
+    "Anthropic"
+   ],
+   [
+    "gpt-6.3-astra",
+    "OpenAI"
+   ]
+  ],
+  "identical_pages": 9,
+  "spots_settled": 367,
+  "auditor": [
+   "gpt-6.2-sol",
+   "OpenAI"
+  ],
+  "planted_mistakes": 70,
+  "planted_caught": 69,
+  "proofread_by_a_person": false
+ },
+ "characters": 15148,
+ "editions": {
+  "book-yoko.epub": "EPUB, sideways lines"
+ },
+ "files": {
+  "book.epub": "5261042ef2445fe56ad7dcfd52a05008d71d7806f73c4354a6aab0b7876949f1",
+  "book-yoko.epub": "b187208729cb27c26cea06f5792008133f03a323419df19bd95655ea414488b5",
+  "book.txt": "e0650167ea288dffad103a85d6d1f679b3196abd9249101a8f8931da79e2d068"
+ },
+ "license": "CC0-1.0"
+}

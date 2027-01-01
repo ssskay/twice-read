@@ -22,6 +22,8 @@ def wanted(slug):
         pictures = sorted(set(re.findall(r'<img[^>]*\bsrc="([^":]+)"', f.read())))
     out = [(slug + ".epub", "book.epub"), ("cover.jpg", "cover.jpg"), ("share.jpg", "art/share.jpg")]
     out += [(html.unescape(p), "web/" + html.unescape(p)) for p in pictures]
+    with open(folder + "/book.json", encoding="utf-8") as f:
+        out += [(slug + n[4:], n) for n in json.load(f)["files"] if n.startswith("book-")]
     if os.path.isfile(folder + "/look.json"):
         with open(folder + "/look.json", encoding="utf-8") as f:
             out += [("art/%s.jpg" % a["to"],) * 2 for a in json.load(f)["art"]]

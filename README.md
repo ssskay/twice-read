@@ -20,7 +20,7 @@ It gets a key by itself, compares one typed page with its scan, shows that it lo
 
 Pull requests are welcome for the code, the rules and new books, also when an AI wrote them. [CONTRIBUTING.md](CONTRIBUTING.md) has one page on that.
 
-## The books so far: a Hawaiʻi shelf
+## The books so far: a Hawaiʻi shelf, and a first Japanese book
 
 <!-- SHELF: written by site/build.py, do not edit by hand -->
 | Book | Author | Year | Pages |
@@ -35,14 +35,15 @@ Pull requests are welcome for the code, the rules and new books, also when an AI
 | [Hawaii: Scenes and Impressions](https://twice-read.pages.dev/1916-hawaii-scenes-and-impressions/) | Katharine Fullerton Gerould | 1916 | 215 |
 | [Reminiscences of Old Hawaii](https://twice-read.pages.dev/1916-reminiscences-of-old-hawaii/) | Sereno Edwards Bishop | 1916 | 69 |
 | [The Passing of Liliuokalani](https://twice-read.pages.dev/1918-passing-of-liliuokalani/) | William C. Hodges, Jr. | 1918 | 69 |
+| [Okashimi: 可笑味, a storybook of jokes and drawings](https://twice-read.pages.dev/1921-okashimi/) | Okamoto Ippei | 1921 | 64 |
 | [With Lord Byron at the Sandwich Islands in 1825](https://twice-read.pages.dev/1922-with-lord-byron-at-the-sandwich-islands/) | James Macrae | 1922 | 89 |
 <!-- /SHELF -->
 
-These are books of their time. Some describe Hawaiian people in ways that are wrong or demeaning. Nothing in the text has been changed or removed, and each book's page says more.
+These are books of their time. Some describe Hawaiian people, or others, in ways that are wrong or demeaning. Nothing in the text has been changed or removed, and each book's page says more.
 
 ## How a book is made
 
-1. **Pick.** HathiTrust, a library group that records the copyright status of scanned books, must list it as public domain. We never decide copyright ourselves.
+1. **Pick.** HathiTrust, a library group that records the copyright status of scanned books, must list it as public domain. For a Japanese book, the National Diet Library of Japan must mark the scan as out of copyright, its author must have died by 1967, and it must be from 1930 or earlier. We never decide copyright ourselves.
 2. **Read twice.** Two AI models from different companies each type every page from its picture.
 3. **Settle.** A script finds every place where the two differ. Two other models look at an enlarged picture of that spot without knowing who typed what. If they disagree, one more look decides, and the decision is written down.
 4. **Test the proofreader.** We plant mistakes in a copy of the book and give it to another AI to proofread, without saying they are there. A book is only published if at least 90% are caught.
